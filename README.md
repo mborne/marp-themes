@@ -31,7 +31,17 @@ paginate: true
 ---
 ```
 
-### Marp CLI
+### Paquet npm
+
+```bash
+npm install --save-dev @mborne/marp-themes @marp-team/marp-cli
+npx marp --html --theme-set node_modules/@mborne/marp-themes/dist/ deck.md -o deck.pdf
+```
+
+Les CSS sont aussi servis par les CDN npm, par exemple
+<https://cdn.jsdelivr.net/npm/@mborne/marp-themes/dist/geodata-paris.css>.
+
+### Marp CLI depuis un clone
 
 ```bash
 # un thème
@@ -47,12 +57,14 @@ npx -y @marp-team/marp-cli@latest --html --theme-set dist/ deck.md -o deck.html
 
 ### Marp for VS Code
 
-Copier le CSS de `dist/` dans le projet et le déclarer dans
-`.vscode/settings.json` :
+Déclarer le thème dans `.vscode/settings.json`, par son URL CDN ou par un
+chemin local (copie du CSS ou `node_modules`) :
 
 ```json
 {
-  "markdown.marp.themes": ["./geodata-paris.css"],
+  "markdown.marp.themes": [
+    "https://cdn.jsdelivr.net/npm/@mborne/marp-themes@0/dist/geodata-paris.css"
+  ],
   "markdown.marp.enableHtml": true
 }
 ```
@@ -74,6 +86,9 @@ npm run build      # themes/*/<nom>.base.css → dist/<nom>.css
 npm run examples   # build + rendu HTML des exemples dans build/
 npm run watch      # serveur de prévisualisation des exemples
 ```
+
+Publication : `npm version patch|minor` puis `npm publish` (le build est
+relancé par `prepack`).
 
 `scripts/build.mjs` embarque en data URI toute référence `url("assets/…")`
 du CSS source. `dist/` est versionné pour pouvoir utiliser les thèmes sans

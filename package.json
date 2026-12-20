@@ -1,11 +1,41 @@
 {
-  "name": "marp-themes",
-  "private": true,
-  "description": "Thèmes Marp (Markdown → HTML/PDF/PPTX)",
+  "name": "@mborne/marp-themes",
+  "version": "0.1.0",
+  "description": "Thèmes Marp (Markdown → HTML/PDF/PPTX), dont geodata-paris (charte graphique de Géodata Paris)",
+  "keywords": [
+    "marp",
+    "marp-theme",
+    "slides",
+    "presentation",
+    "geodata-paris"
+  ],
+  "author": "Mickael Borne",
   "license": "MIT",
+  "homepage": "https://github.com/mborne/marp-themes#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mborne/marp-themes.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mborne/marp-themes/issues"
+  },
   "type": "module",
+  "files": [
+    "dist/",
+    "themes/*/README.md",
+    "themes/*/examples/**"
+  ],
+  "exports": {
+    "./geodata-paris.css": "./dist/geodata-paris.css",
+    "./dist/*": "./dist/*",
+    "./package.json": "./package.json"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "build": "node scripts/build.mjs",
+    "prepack": "npm run build",
     "examples": "npm run build && marp --html --allow-local-files --theme-set dist/ --input-dir themes/ --output build/",
     "preview": "npm run build && marp --html --theme-set dist/ --images png themes/geodata-paris/examples/exemple.md -o build/apercu/exemple.png",
     "watch": "marp --html --theme-set dist/ --server themes/"
