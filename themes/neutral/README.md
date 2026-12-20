@@ -9,7 +9,9 @@ Il utilise les mêmes classes de mise en page que les autres thèmes du dépôt
 
 ![Aperçu du thème neutral](examples/apercu.png)
 
-Exemple complet : [`examples/exemple.md`](examples/exemple.md).
+Exemple complet et formation à Marp :
+[`examples/prise-en-main.md`](../../examples/prise-en-main.md), deck commun à
+tous les thèmes, écrit avec `theme: neutral`.
 
 ## En-tête
 
