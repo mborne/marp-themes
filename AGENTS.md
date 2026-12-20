@@ -129,7 +129,7 @@ et à intégrer à ce dépôt sous le nom `marp-geodata-paris`
 
 - Pas de commit direct sur `main` : branche `feat/…`, `fix/…` ou `docs/…`,
   puis PR liée à son issue (`Closes #N`).
-- Messages de commit courts, en français, à l'impératif nominal (ex.
+- Messages de commit courts, en français, en phrase nominale (ex.
   « Thème neutral sur le socle commun »).
 - Le paquet `@mborne/marp-themes` est **privé**, non publié sur npm : il
   est référencé par tag Git. Nouvelle version : `npm version patch|minor`
