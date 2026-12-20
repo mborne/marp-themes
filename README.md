@@ -37,12 +37,12 @@ Le paquet `@mborne/marp-themes` n'est pas publié sur le registre npm :
 le référencer par un tag du dépôt GitHub.
 
 ```bash
-npm install --save-dev github:mborne/marp-themes#v0.1.0 @marp-team/marp-cli
+npm install --save-dev github:mborne/marp-themes#v0.1.1 @marp-team/marp-cli
 npx marp --html --theme-set node_modules/@mborne/marp-themes/dist/ deck.md -o deck.pdf
 ```
 
 Les CSS d'un tag sont aussi servis par jsDelivr, par exemple
-<https://cdn.jsdelivr.net/gh/mborne/marp-themes@v0.1.0/dist/geodata-paris.css>.
+<https://cdn.jsdelivr.net/gh/mborne/marp-themes@v0.1.1/dist/geodata-paris.css>.
 
 ### Marp CLI depuis un clone
 
@@ -68,7 +68,7 @@ chemin local (copie du CSS ou `node_modules`) :
 ```json
 {
   "markdown.marp.themes": [
-    "https://cdn.jsdelivr.net/gh/mborne/marp-themes@v0.1.0/dist/geodata-paris.css"
+    "https://cdn.jsdelivr.net/gh/mborne/marp-themes@v0.1.1/dist/geodata-paris.css"
   ],
   "markdown.marp.enableHtml": true
 }
