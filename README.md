@@ -23,7 +23,7 @@ changer de thème ne demande pas de retoucher le Markdown.
 
 | Thème                                           | Description                                                                                                 |
 | ----------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
-| [geodata-paris](themes/geodata-paris/README.md) | Charte graphique de [Géodata Paris](https://geodata-paris.fr/fr/charte-graphique-et-outils) (octobre 2025). |
+| [geodata-paris](themes/geodata-paris/README.md) | Charte graphique de [Géodata Paris](https://geodata-paris.fr/fr/charte-graphique-et-outils) (octobre 2025), avec la skill d'écriture `marp-geodata-paris`. |
 | [neutral](themes/neutral/README.md) | Thème sobre sans identité d'organisme (palette ardoise, polices système), libre d'usage. |
 
 ## Prendre en main
@@ -107,6 +107,7 @@ themes/<nom>/
 ├── <nom>.base.css   # source du thème (@theme <nom>, inclut le socle commun)
 ├── assets/          # images référencées par url("assets/…")
 ├── examples/        # apercu.png, généré par npm run preview
+├── skill/           # skill d'agent propre au thème (facultatif)
 └── README.md
 dist/<nom>.css       # généré : ne pas éditer
 examples/
@@ -129,6 +130,8 @@ listées dans `scripts/examples.mjs`.
 Nouvelle version : `npm version patch|minor` (met à jour `package.json`,
 commite et crée le tag `vX.Y.Z`), puis `git push --follow-tags`. Vérifier
 que `dist/` est à jour (`npm run build`) avant.
+Mettre aussi à jour les tags cités dans ce README, dans le deck et dans la
+skill [`marp-geodata-paris`](themes/geodata-paris/skill/marp-geodata-paris/SKILL.md).
 
 `scripts/build.mjs` remplace chaque commentaire `/* @include _shared/layout.css */`
 par le socle commun, puis embarque en data URI toute référence

@@ -82,12 +82,13 @@ Les couleurs de la charte sont exposées en variables CSS `--gp-*` (ex.
 > [#1](https://github.com/mborne/marp-themes/issues/1) pour la
 > correspondance.
 
-## Règles d'usage
+## Règles d'usage et skill `marp-geodata-paris`
 
 Le thème ne fait que la mise en forme. Les règles d'écriture de la marque
 (nom « Géodata Paris », usage des couleurs d'accent, logos des tutelles…)
-sont décrites dans la skill
-[marp-geodata](https://github.com/mborne/skills/tree/main/skills/marp-geodata).
+sont portées par la skill d'agent
+[`marp-geodata-paris`](skill/marp-geodata-paris/README.md) : voir son README
+pour sa présentation et son installation.
 
 ## Logos
 
