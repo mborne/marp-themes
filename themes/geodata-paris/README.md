@@ -22,8 +22,9 @@ footer: Nom de l'événement — JJ/MM/AAAA
 ---
 ```
 
-Les polices Raleway, Roboto et Roboto Mono sont chargées depuis Google Fonts :
-sans réseau, les installer localement, sinon le rendu bascule sur Arial.
+Les polices Raleway, Roboto (droit et italique) et Roboto Mono sont
+embarquées dans le thème (polices variables, sous-ensemble latin) : aucun
+accès réseau n'est nécessaire au rendu.
 
 ## Mises en page
 
@@ -67,3 +68,11 @@ Les logos de [`assets/`](assets/) sont la propriété de Géodata Paris et sont
 repris tels que publiés sur
 <https://geodata-paris.fr/fr/charte-graphique-et-outils>. Ils ne sont pas
 couverts par la licence MIT du dépôt.
+
+## Polices
+
+Les fichiers de [`assets/fonts/`](assets/fonts/) proviennent de
+[Fontsource](https://fontsource.org/) (paquets `@fontsource-variable/*`,
+sous-ensemble latin) et sont distribués sous
+[SIL Open Font License 1.1](https://openfontlicense.org/) : voir les
+fichiers `OFL-*.txt`.

@@ -107,4 +107,5 @@ masquer la pagination, utiliser `display: none`.
 
 Code et CSS sous licence [MIT](LICENSE). Les logos présents dans
 `themes/*/assets/` restent la propriété de leurs détenteurs respectifs (voir
-le README de chaque thème).
+le README de chaque thème). Les polices embarquées sont sous
+[SIL Open Font License 1.1](https://openfontlicense.org/).
