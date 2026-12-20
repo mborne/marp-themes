@@ -1,0 +1,149 @@
+/*
+ * @theme neutral
+ * @author Mickael Borne
+ * @size 16:9 1280px 720px
+ * @size 4:3 960px 720px
+ *
+ * Thème Marp sobre, sans identité visuelle d'organisme : mêmes classes de
+ * mise en page que les autres thèmes du dépôt (socle commun
+ * themes/_shared/layout.css), ce qui permet de changer de thème sans
+ * retoucher le Markdown.
+ *
+ * SOURCE DU THÈME : dist/neutral.css est généré depuis ce fichier par
+ * scripts/build.mjs.
+ *
+ * Classes de diapositives (<!-- _class: ... -->) :
+ *   title     couverture sur aplat sombre
+ *   chapter   intercalaire de partie sur aplat sombre
+ *   end       diapositive de clôture sur aplat sombre
+ *   accent    mise en avant sur aplat clair
+ *   invert    mise en avant sur aplat très sombre
+ *   aside     contenu avec colonne étroite à gauche (le 1er blockquote)
+ *   columns   contenu sur deux colonnes (<div class="col">, nécessite --html)
+ *   center    contenu centré (citation, chiffre clé)
+ *   full      image pleine page (sans pagination)
+ *
+ * Classes utilitaires (HTML) : .primary, .accent-color, .small, .source,
+ * .figure
+ *
+ * Personnalisation : redéfinir les variables de la règle section {} (ex.
+ * --primary, --accent, --font-heading) dans un thème dérivé ou un bloc
+ * <style> du deck.
+ */
+
+/* @include _shared/layout.css */
+
+/* ================================================================
+ * Thème neutral
+ * ================================================================ */
+
+section {
+  /* Palette : ardoise + un accent bleu */
+  --primary: #1e293b;
+  --accent: #2563eb;
+  --text: #334155;
+  --muted: #64748b;
+  --background: #ffffff;
+  --mark-bg: #fef08a;
+  --code-bg: #f1f5f9;
+  --code-text: #0f172a;
+  --table-border: #e2e8f0;
+  --table-stripe: #f8fafc;
+  --cover-bg: #1e293b;
+  --cover-text: #ffffff;
+  --cover-highlight: #93c5fd;
+  --accent-bg: #eff6ff;
+  --accent-text: #1e3a8a;
+  --invert-bg: #0f172a;
+  --invert-text: #ffffff;
+  --invert-highlight: #fbbf24;
+
+  /* Polices système : aucun fichier embarqué, aucune dépendance réseau */
+  --font-heading: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Liberation Sans', sans-serif;
+  --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Liberation Sans', sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace;
+
+  /* Filet d'accent en haut à gauche */
+  background-image: linear-gradient(var(--accent), var(--accent));
+  background-repeat: no-repeat;
+  background-position: var(--margin-x) 70px;
+  background-size: 64px 4px;
+}
+
+/* Les polices système n'ont pas toujours de graisse extra-light */
+h1, section.title h1, section.chapter h1, section.end h1, .figure {
+  font-weight: 300;
+}
+
+section.chapter h6 {
+  font-weight: 300;
+}
+
+/* ---------- Listes ---------- */
+
+ul > li::marker, ol > li::marker {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+section.title li::marker, section.chapter li::marker, section.end li::marker {
+  color: var(--cover-highlight);
+}
+
+section.accent li::marker {
+  color: var(--accent-text);
+}
+
+section.invert li::marker {
+  color: var(--invert-highlight);
+}
+
+/* ---------- Coloration syntaxique (highlight.js) ---------- */
+
+.hljs-keyword, .hljs-selector-tag, .hljs-built_in { color: #1d4ed8; font-weight: 600; }
+.hljs-string, .hljs-attr-value { color: #047857; }
+.hljs-number, .hljs-literal { color: #b45309; }
+.hljs-comment, .hljs-quote { color: #64748b; font-style: italic; }
+.hljs-title, .hljs-section, .hljs-function { color: #7c3aed; }
+.hljs-attr, .hljs-attribute, .hljs-variable, .hljs-property { color: #be123c; }
+.hljs-meta, .hljs-type { color: #0e7490; }
+
+/* ---------- Pagination « 2 / 7 » en bas à droite ---------- */
+
+section[data-marpit-pagination]::after {
+  content: attr(data-marpit-pagination) ' / ' attr(data-marpit-pagination-total);
+  position: absolute;
+  right: var(--margin-x);
+  bottom: 26px;
+  left: auto;
+  top: auto;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-heading);
+  font-size: 15px;
+  color: var(--muted);
+}
+
+section.accent[data-marpit-pagination]::after {
+  color: var(--accent-text);
+}
+
+section.invert[data-marpit-pagination]::after {
+  color: var(--invert-text);
+}
+
+/* ---------- Classes utilitaires propres au thème ---------- */
+
+.accent-color { color: var(--accent); }
+
+/* ---------- Aplats ---------- */
+
+/* Filet d'accent sur les aplats sombres */
+section.title, section.chapter {
+  background-image: linear-gradient(var(--cover-highlight), var(--cover-highlight));
+  background-position: 110px 70px;
+}
+
+section.end, section.accent, section.invert, section.full {
+  background-image: none;
+}
