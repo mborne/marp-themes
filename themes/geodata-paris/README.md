@@ -5,6 +5,15 @@ Thème Marp inspiré de la
 (octobre 2025) : bleu `#2b317f`, titres Raleway extra-light / bold, texte
 Roboto, logo, courbes de niveau, pagination « 02 / 35 ».
 
+> [!IMPORTANT]
+> **Usage réservé aux personnes autorisées par Géodata Paris.** Ce thème
+> reproduit l'identité visuelle et les logos de Géodata Paris. Ne l'utiliser
+> que pour des présentations faites au nom de Géodata Paris ou avec son
+> autorisation (ex. dans le cadre d'une activité d'enseignement ou de
+> recherche à l'école). Ce thème n'est pas un outil officiel de Géodata Paris
+> et ne remplace pas son modèle PowerPoint. En cas de doute :
+> <communication@geodata-paris.fr>.
+
 ![Aperçu du thème geodata-paris](examples/apercu.png)
 
 Exemple complet : [`examples/exemple.md`](examples/exemple.md).

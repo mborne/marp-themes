@@ -7,6 +7,11 @@
  * Thème Marp inspiré de la charte graphique de Géodata Paris (octobre 2025) :
  * https://geodata-paris.fr/fr/charte-graphique-et-outils
  *
+ * USAGE RÉSERVÉ aux personnes autorisées par Géodata Paris : ce thème
+ * reproduit son identité visuelle et ses logos (propriété de Géodata Paris,
+ * hors licence MIT). Thème non officiel. Contact :
+ * communication@geodata-paris.fr
+ *
  * FICHIER GÉNÉRÉ — éditer themes/geodata-paris/geodata-paris.base.css puis relancer
  * scripts/build.mjs (qui embarque les url("assets/…") en data URI).
  *

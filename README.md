@@ -7,6 +7,12 @@ Thèmes [Marp](https://marp.app/) (Markdown → HTML / PDF / PPTX).
 > graphiques pour Marp : ils ne constituent pas des outils officiels des
 > organismes cités et ne remplacent pas leurs modèles officiels.
 
+> [!IMPORTANT]
+> **Usage soumis à autorisation.** Certains thèmes reproduisent l'identité
+> visuelle et les logos d'un organisme (ex. `geodata-paris`). Leur usage est
+> réservé aux personnes autorisées par cet organisme à communiquer sous sa
+> marque : voir l'avertissement du README de chaque thème.
+
 > [!CAUTION]
 > **Contenu généré par IA.** Le contenu de ce dépôt a été produit en grande
 > partie avec l'assistance d'une IA (Claude Code) puis relu. Vérifiez les
