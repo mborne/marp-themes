@@ -15,15 +15,14 @@ Thèmes [Marp](https://marp.app/) (Markdown → HTML / PDF / PPTX).
 
 > [!CAUTION]
 > **Contenu généré par IA.** Le contenu de ce dépôt a été produit en grande
-> partie avec l'assistance d'une IA (Claude Code) puis relu. Vérifiez les
-> résultats avant toute diffusion.
+> partie avec l'assistance d'une IA (Claude Code) sans relecture complète. Vérifiez les résultats avant toute diffusion.
 
 Tous les thèmes partagent les mêmes classes de mise en page (`title`,
 `chapter`, `aside`, `columns`, `center`, `accent`, `invert`, `end`, `full`) :
 changer de thème ne demande pas de retoucher le Markdown.
 
-| Thème | Description |
-| --- | --- |
+| Thème                                           | Description                                                                                                 |
+| ----------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
 | [geodata-paris](themes/geodata-paris/README.md) | Charte graphique de [Géodata Paris](https://geodata-paris.fr/fr/charte-graphique-et-outils) (octobre 2025). |
 | [neutral](themes/neutral/README.md) | Thème sobre sans identité d'organisme (palette ardoise, polices système), libre d'usage. |
 
