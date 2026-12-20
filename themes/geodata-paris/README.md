@@ -84,4 +84,6 @@ Les fichiers de [`assets/fonts/`](assets/fonts/) proviennent de
 [Fontsource](https://fontsource.org/) (paquets `@fontsource-variable/*`,
 sous-ensemble latin) et sont distribués sous
 [SIL Open Font License 1.1](https://openfontlicense.org/) : voir les
-fichiers `OFL-*.txt`.
+fichiers `OFL-*.txt`. Les mentions de copyright et le texte de la licence
+sont aussi reproduits en commentaire dans `dist/geodata-paris.css`, qui
+peut ainsi circuler seul.

@@ -24,7 +24,8 @@
   "files": [
     "dist/",
     "themes/*/README.md",
-    "themes/*/examples/**"
+    "themes/*/examples/**",
+    "themes/*/assets/fonts/OFL-*.txt"
   ],
   "exports": {
     "./geodata-paris.css": "./dist/geodata-paris.css",
