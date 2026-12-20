@@ -18,6 +18,10 @@ Thèmes [Marp](https://marp.app/) (Markdown → HTML / PDF / PPTX).
 > partie avec l'assistance d'une IA (Claude Code) puis relu. Vérifiez les
 > résultats avant toute diffusion.
 
+Tous les thèmes partagent les mêmes classes de mise en page (`title`,
+`chapter`, `aside`, `columns`, `center`, `accent`, `invert`, `end`, `full`) :
+changer de thème ne demande pas de retoucher le Markdown.
+
 | Thème | Description |
 | --- | --- |
 | [geodata-paris](themes/geodata-paris/README.md) | Charte graphique de [Géodata Paris](https://geodata-paris.fr/fr/charte-graphique-et-outils) (octobre 2025). |
@@ -83,8 +87,10 @@ chemin local (copie du CSS ou `node_modules`) :
 ## Développement
 
 ```text
+themes/_shared/
+└── layout.css       # socle commun : structure et classes de mise en page
 themes/<nom>/
-├── <nom>.base.css   # source du thème (@theme <nom>)
+├── <nom>.base.css   # source du thème (@theme <nom>, inclut le socle commun)
 ├── assets/          # images référencées par url("assets/…")
 ├── examples/        # deck de démonstration + aperçu
 └── README.md
@@ -102,8 +108,9 @@ Nouvelle version : `npm version patch|minor` (met à jour `package.json`,
 commite et crée le tag `vX.Y.Z`), puis `git push --follow-tags`. Vérifier
 que `dist/` est à jour (`npm run build`) avant.
 
-`scripts/build.mjs` embarque en data URI toute référence `url("assets/…")`
-du CSS source. `dist/` est versionné pour pouvoir utiliser les thèmes sans
+`scripts/build.mjs` remplace chaque commentaire `/* @include _shared/layout.css */`
+par le socle commun, puis embarque en data URI toute référence
+`url("assets/…")` du CSS source. `dist/` est versionné pour pouvoir utiliser les thèmes sans
 étape de build.
 
 Note : Marpit supprime `content` des règles `::after` des thèmes ; pour

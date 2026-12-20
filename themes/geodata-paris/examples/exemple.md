@@ -7,7 +7,7 @@ title: Les forêts françaises face au défi climatique
 footer: Colloque recherche — 20/12/2025
 ---
 
-<!-- _class: titre -->
+<!-- _class: title -->
 <!-- _paginate: skip -->
 <!-- _footer: "" -->
 
@@ -37,7 +37,7 @@ mercredi 20 décembre 2025
 
 ---
 
-<!-- _class: chapitre -->
+<!-- _class: chapter -->
 <!-- _paginate: hold -->
 
 ###### 01
@@ -73,7 +73,7 @@ gdal_calc.py -A mns.tif -B mnt.tif --calc="A-B" --outfile=mnh.tif
 
 ---
 
-<!-- _class: colonnes -->
+<!-- _class: columns -->
 
 ## Deux colonnes
 
@@ -98,15 +98,15 @@ gdal_calc.py -A mns.tif -B mnt.tif --calc="A-B" --outfile=mnh.tif
 
 ---
 
-<!-- _class: centre -->
+<!-- _class: center -->
 
-<div class="chiffre">93 %</div>
+<div class="figure">93 %</div>
 
 ### des placettes correctement classées
 
 ---
 
-<!-- _class: sable -->
+<!-- _class: accent -->
 
 ## À retenir
 
@@ -115,13 +115,13 @@ gdal_calc.py -A mns.tif -B mnt.tif --calc="A-B" --outfile=mnh.tif
 
 ---
 
-<!-- _class: violet -->
+<!-- _class: invert -->
 
 > « Former à rendre le monde lisible. »
 
 ---
 
-<!-- _class: fin -->
+<!-- _class: end -->
 <!-- _paginate: skip -->
 <!-- _footer: "" -->
 
