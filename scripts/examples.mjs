@@ -24,7 +24,7 @@ const BUILD = join(ROOT, 'build');
 const ASSETS = join(ROOT, 'examples', 'assets');
 
 // Diapositives de la planche d'aperçu (numéros à partir de 1), 2 colonnes
-const PREVIEW_SLIDES = [1, 2, 3, 4, 13, 14, 24, 25];
+const PREVIEW_SLIDES = [1, 2, 5, 6, 12, 13, 23, 24];
 const PREVIEW_WIDTH = 480;
 const PREVIEW_GAP = 12;
 

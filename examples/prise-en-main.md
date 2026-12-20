@@ -24,36 +24,7 @@ tous les thèmes du dépôt en changeant seulement la ligne « theme: ».
 
 ## Des présentations écrites en Markdown, mises en forme par un thème
 
-github.com/mborne/marp-themes
-
----
-
-<!-- _class: aside -->
-
-> Marp et marp-themes
-> Installer et exporter
-> Écrire un deck
-> Les mises en page
-> Aller plus loin
-
-## Au programme
-
-### Une formation qui se montre elle-même
-
-- Chaque diapositive affiche **le Markdown qui la produit**
-- Le même fichier s'affiche avec **tous les thèmes** du dépôt
-- Source : `examples/prise-en-main.md`
-
----
-
-<!-- _class: chapter -->
-<!-- _paginate: hold -->
-
-###### 01
-
-# Marp **et marp-themes**
-
-## Écrire le fond, laisser le thème gérer la forme
+[github.com/mborne/marp-themes](https://github.com/mborne/marp-themes)
 
 ---
 
@@ -61,13 +32,13 @@ github.com/mborne/marp-themes
 
 ## Marp : des slides en Markdown
 
-- Un fichier texte, versionnable avec Git
-- `---` sépare les diapositives
+- Un fichier texte versionnable, `---` entre les diapositives
 - Un **thème CSS** donne l'apparence
-- Export **HTML**, **PDF** ou **PPTX**
-- Aperçu en direct dans VS Code
+- [Marp CLI](https://github.com/marp-team/marp-cli) : export **HTML**, **PDF**, **PPTX**
+- [Marp for VS Code](https://marketplace.visualstudio.com/items?itemName=marp-team.marp-vscode) : aperçu en direct
+- [Marpit](https://marpit.marp.app/) : directives, images, thèmes
 
-<p class="source">Documentation : marp.app et marpit.marp.app</p>
+<p class="source">Documentation : <a href="https://marp.app/">marp.app</a></p>
 
 ---
 
@@ -75,11 +46,13 @@ github.com/mborne/marp-themes
 
 | Thème           | Usage                                                  |
 | --------------- | ------------------------------------------------------ |
-| `neutral`       | sobre, sans identité d'organisme, libre d'usage        |
-| `geodata-paris` | charte de Géodata Paris, réservé aux personnes autorisées |
+| [`neutral`](https://github.com/mborne/marp-themes/tree/main/themes/neutral) | sobre, sans identité d'organisme, libre d'usage |
+| [`geodata-paris`](https://github.com/mborne/marp-themes/tree/main/themes/geodata-paris) | charte de Géodata Paris, réservé aux personnes autorisées |
 
 - Tous les thèmes partagent les **mêmes classes de mise en page**
 - Chaque thème est **un seul fichier CSS** autonome (polices et logos embarqués)
+
+<p class="source">Dépôt et documentation : <a href="https://github.com/mborne/marp-themes">github.com/mborne/marp-themes</a></p>
 
 ---
 
@@ -93,10 +66,27 @@ github.com/mborne/marp-themes
 
 ---
 
+<!-- _class: aside -->
+
+> Installer et exporter
+> Écrire un deck
+> Les mises en page
+> Aller plus loin
+
+## Au programme
+
+### Une formation qui se montre elle-même
+
+- Chaque diapositive affiche **le Markdown qui la produit**
+- Le même fichier s'affiche avec **tous les thèmes** du dépôt
+- Source : [`examples/prise-en-main.md`](https://github.com/mborne/marp-themes/blob/main/examples/prise-en-main.md)
+
+---
+
 <!-- _class: chapter -->
 <!-- _paginate: hold -->
 
-###### 02
+###### 01
 
 # Installer **et exporter**
 
@@ -106,7 +96,7 @@ github.com/mborne/marp-themes
 
 ## Prévisualiser dans VS Code
 
-### Extension Marp for VS Code (`marp-team.marp-vscode`)
+### Extension [Marp for VS Code](https://marketplace.visualstudio.com/items?itemName=marp-team.marp-vscode) (`marp-team.marp-vscode`)
 
 Dans `.vscode/settings.json`, déclarer le thème par son URL ou un chemin local :
 
@@ -139,12 +129,14 @@ npx marp --html --theme-set node_modules/@mborne/marp-themes/dist/ deck.md
 - `--allow-local-files` : images locales en PDF / PPTX
 - `--theme neutral` : force un thème sans modifier le fichier
 
+<p class="source">Toutes les options : <a href="https://github.com/marp-team/marp-cli">github.com/marp-team/marp-cli</a></p>
+
 ---
 
 <!-- _class: chapter -->
 <!-- _paginate: hold -->
 
-###### 03
+###### 02
 
 # Écrire **un deck**
 
@@ -210,6 +202,8 @@ Du texte, des listes, des images…
 
 Avec `_`, la directive ne vaut que **pour cette diapositive** ; sans, elle vaut pour celle-ci **et les suivantes**.
 
+<p class="source">Toutes les directives : <a href="https://marpit.marp.app/directives">marpit.marp.app/directives</a></p>
+
 ---
 
 <!-- _class: columns -->
@@ -255,7 +249,9 @@ du `code` et un [lien](https://marp.app).
 | `![bg contain](carte.jpg)`      | fond entier, sans rognage                   |
 | `![bg right:42%](carte.png)`    | fond sur une partie, le texte à côté        |
 
-La 4ᵉ diapositive utilise `![bg right:42% contain](assets/chaine-marp.svg)`.
+La diapositive « Marp » utilise `![bg right:42% contain](assets/chaine-marp.svg)`.
+
+<p class="source">Syntaxe complète : <a href="https://marpit.marp.app/image-syntax">marpit.marp.app/image-syntax</a></p>
 
 ---
 
@@ -289,6 +285,8 @@ gdalinfo carte.tif
 * Une liste à `*` apparaît **point par point** (présentation HTML)
 * Notes et apparitions : mode présentateur de l'export HTML
 
+<p class="source">Documentation : <a href="https://marpit.marp.app/fragmented-list">marpit.marp.app/fragmented-list</a></p>
+
 <!--
 Voici une note de l'orateur : visible dans le mode présentateur de l'export
 HTML et dans les notes PPTX, jamais sur la diapositive.
@@ -299,7 +297,7 @@ HTML et dans les notes PPTX, jamais sur la diapositive.
 <!-- _class: chapter -->
 <!-- _paginate: hold -->
 
-###### 04
+###### 03
 
 # Les mises en page **du socle commun**
 
@@ -465,7 +463,7 @@ Chaque thème peut ajouter ses propres classes : voir son README.
 <!-- _class: chapter -->
 <!-- _paginate: hold -->
 
-###### 05
+###### 04
 
 # Aller **plus loin**
 
@@ -489,6 +487,8 @@ section {
 - Liste complète : `themes/_shared/layout.css`
 - `<style scoped>` limite le style à une seule diapositive
 
+<p class="source">Documentation : <a href="https://marpit.marp.app/theme-css">marpit.marp.app/theme-css</a></p>
+
 ---
 
 <!-- _class: aside -->
@@ -499,9 +499,9 @@ section {
 
 ## Ressources
 
-- **marp.app** : Marp CLI, Marp for VS Code, export
-- **marpit.marp.app** : directives, syntaxe des images
-- **github.com/mborne/marp-themes** : README de chaque thème (classes propres, couleurs, conditions d'usage), issues pour signaler un problème ou proposer un thème
+- [marp.app](https://marp.app/) : [Marp CLI](https://github.com/marp-team/marp-cli), [Marp for VS Code](https://marketplace.visualstudio.com/items?itemName=marp-team.marp-vscode)
+- [marpit.marp.app](https://marpit.marp.app/) : [directives](https://marpit.marp.app/directives), [images](https://marpit.marp.app/image-syntax), [thèmes](https://marpit.marp.app/theme-css)
+- [github.com/mborne/marp-themes](https://github.com/mborne/marp-themes) : README de chaque thème, [issues](https://github.com/mborne/marp-themes/issues) pour signaler un problème ou proposer un thème
 
 ---
 
@@ -513,4 +513,4 @@ section {
 
 Copier ce fichier, changer `theme:`, écrire.
 
-github.com/mborne/marp-themes
+[github.com/mborne/marp-themes](https://github.com/mborne/marp-themes)
