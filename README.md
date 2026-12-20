@@ -60,7 +60,9 @@ npx -y @marp-team/marp-cli@latest --html --theme-set dist/ deck.md -o deck.html
 
 ### Marp for VS Code
 
-Déclarer le thème dans `.vscode/settings.json`, par son URL CDN ou par un
+Installer l'extension
+[Marp for VS Code](https://marketplace.visualstudio.com/items?itemName=marp-team.marp-vscode)
+(`marp-team.marp-vscode`), puis déclarer le thème dans `.vscode/settings.json`, par son URL CDN ou par un
 chemin local (copie du CSS ou `node_modules`) :
 
 ```json
