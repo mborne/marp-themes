@@ -25,9 +25,10 @@ section {
   --text: #333333;
   --muted: #77778a;
   --background: #ffffff;
-  --link-underline: currentColor;
+  --accent: #2563eb;
+  --link-underline: var(--accent);
   --mark-bg: #fff3b0;
-  --quote-border: var(--primary);
+  --quote-border: var(--accent);
   --code-bg: #eef0f6;
   --code-text: #1f2340;
   --table-border: #d5d7e6;
@@ -240,8 +241,8 @@ figure {
 header {
   position: absolute;
   top: 46px;
-  left: 260px;
-  right: 200px;
+  left: var(--margin-x);
+  right: var(--margin-x);
   font-family: var(--font-heading);
   font-size: 16px;
   font-weight: 600;
@@ -312,10 +313,10 @@ section.title blockquote, section.chapter blockquote, section.end blockquote {
   border-left-color: var(--cover-highlight);
 }
 
-/* Couverture : colonne de texte à droite */
+/* Couverture */
 section.title {
-  padding: 250px 110px 70px 480px;
-  justify-content: flex-start;
+  padding: 80px 110px;
+  justify-content: center;
 }
 
 /* Surtitre : h6 placé avant le h1 */
@@ -342,24 +343,17 @@ section.title h2 {
   font-weight: 300;
 }
 
-/* Date / lieu / auteur·ices : paragraphes alignés à droite en gras */
+/* Date / lieu / auteur·ices : paragraphes en gras */
 section.title p {
   font-family: var(--font-heading);
   font-weight: 700;
   font-size: 20px;
-  text-align: right;
   margin: 0 0 0.2em 0;
-}
-
-section.title footer {
-  left: 70px;
-  bottom: 50px;
-  font-weight: 600;
 }
 
 /* Intercalaire de partie */
 section.chapter {
-  padding: 60px 110px 220px 480px;
+  padding: 80px 110px;
   justify-content: center;
 }
 
@@ -384,7 +378,7 @@ section.chapter h6 {
 
 /* Clôture */
 section.end {
-  padding: 200px 110px 80px 110px;
+  padding: 80px 110px;
   justify-content: center;
   align-items: center;
   text-align: center;

@@ -25,6 +25,7 @@ changer de thème ne demande pas de retoucher le Markdown.
 | Thème | Description |
 | --- | --- |
 | [geodata-paris](themes/geodata-paris/README.md) | Charte graphique de [Géodata Paris](https://geodata-paris.fr/fr/charte-graphique-et-outils) (octobre 2025). |
+| [neutral](themes/neutral/README.md) | Thème sobre sans identité d'organisme (palette ardoise, polices système), libre d'usage. |
 
 ## Utilisation
 

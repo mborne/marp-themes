@@ -2,13 +2,14 @@
   "name": "@mborne/marp-themes",
   "version": "0.1.2",
   "private": true,
-  "description": "Thèmes Marp (Markdown → HTML/PDF/PPTX), dont geodata-paris (charte graphique de Géodata Paris)",
+  "description": "Thèmes Marp (Markdown → HTML/PDF/PPTX) : geodata-paris (charte graphique de Géodata Paris) et neutral",
   "keywords": [
     "marp",
     "marp-theme",
     "slides",
     "presentation",
-    "geodata-paris"
+    "geodata-paris",
+    "neutral"
   ],
   "author": "Mickael Borne",
   "license": "MIT",
@@ -29,6 +30,7 @@
   ],
   "exports": {
     "./geodata-paris.css": "./dist/geodata-paris.css",
+    "./neutral.css": "./dist/neutral.css",
     "./dist/*": "./dist/*",
     "./package.json": "./package.json"
   },

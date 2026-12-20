@@ -312,6 +312,38 @@ section.accent[data-marpit-pagination]::after, section.invert[data-marpit-pagina
 .raspberry { color: var(--gp-framboise); }
 .yellow { color: var(--gp-jaune); }
 
+/* ---------- Placement autour du logo et des courbes de niveau ---------- */
+
+/* En-tête entre le logo et la pagination */
+header {
+  left: 260px;
+  right: 200px;
+}
+
+/* Couverture : colonne de texte à droite, date alignée à droite */
+section.title {
+  padding: 250px 110px 70px 480px;
+  justify-content: flex-start;
+}
+
+section.title p {
+  text-align: right;
+}
+
+section.title footer {
+  left: 70px;
+  bottom: 50px;
+  font-weight: 600;
+}
+
+section.chapter {
+  padding: 60px 110px 220px 480px;
+}
+
+section.end {
+  padding: 200px 110px 80px 110px;
+}
+
 /* ---------- Habillages des aplats ---------- */
 
 /* Couverture : logo blanc en haut à gauche, courbes en haut et en bas */

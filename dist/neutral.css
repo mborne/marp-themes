@@ -1,0 +1,641 @@
+/*
+ * @theme neutral
+ * @author Mickael Borne
+ * @size 16:9 1280px 720px
+ * @size 4:3 960px 720px
+ *
+ * Thème Marp sobre, sans identité visuelle d'organisme : mêmes classes de
+ * mise en page que les autres thèmes du dépôt (socle commun
+ * themes/_shared/layout.css), ce qui permet de changer de thème sans
+ * retoucher le Markdown.
+ *
+ * FICHIER GÉNÉRÉ — éditer themes/neutral/neutral.base.css puis relancer
+ * scripts/build.mjs.
+ *
+ * Classes de diapositives (<!-- _class: ... -->) :
+ *   title     couverture sur aplat sombre
+ *   chapter   intercalaire de partie sur aplat sombre
+ *   end       diapositive de clôture sur aplat sombre
+ *   accent    mise en avant sur aplat clair
+ *   invert    mise en avant sur aplat très sombre
+ *   aside     contenu avec colonne étroite à gauche (le 1er blockquote)
+ *   columns   contenu sur deux colonnes (<div class="col">, nécessite --html)
+ *   center    contenu centré (citation, chiffre clé)
+ *   full      image pleine page (sans pagination)
+ *
+ * Classes utilitaires (HTML) : .primary, .accent-color, .small, .source,
+ * .figure
+ *
+ * Personnalisation : redéfinir les variables de la règle section {} (ex.
+ * --primary, --accent, --font-heading) dans un thème dérivé ou un bloc
+ * <style> du deck.
+ */
+
+/*
+ * Socle commun des thèmes : structure des diapositives et classes de mise en
+ * page partagées. Inséré dans chaque thème par scripts/build.mjs à
+ * l'emplacement du marqueur « @include _shared/layout.css » (commentaire).
+ *
+ * Classes de diapositives (<!-- _class: ... -->) :
+ *   title     couverture (aplat --cover-bg)
+ *   chapter   intercalaire de partie (aplat --cover-bg)
+ *   end       clôture (aplat --cover-bg, centré)
+ *   accent    mise en avant sur aplat secondaire clair (--accent-bg)
+ *   invert    mise en avant sur aplat sombre (--invert-bg)
+ *   aside     contenu + colonne étroite à gauche (le 1er blockquote)
+ *   columns   deux colonnes (<div class="col">…</div> ×2, nécessite --html)
+ *   center    contenu centré (citation, chiffre clé)
+ *   full      image pleine page (sans habillage ni pagination)
+ *
+ * Classes utilitaires (HTML) : .primary, .small, .source, .figure
+ *
+ * Variables : les thèmes les redéfinissent dans leur propre règle section {}.
+ */
+
+section {
+  /* Couleurs */
+  --primary: #1f2937;
+  --text: #333333;
+  --muted: #77778a;
+  --background: #ffffff;
+  --accent: #2563eb;
+  --link-underline: var(--accent);
+  --mark-bg: #fff3b0;
+  --quote-border: var(--accent);
+  --code-bg: #eef0f6;
+  --code-text: #1f2340;
+  --table-border: #d5d7e6;
+  --table-stripe: #f7f7fb;
+  /* Aplats : couverture / chapitre / fin */
+  --cover-bg: var(--primary);
+  --cover-text: #ffffff;
+  --cover-highlight: #ffd84d;
+  /* Aplat secondaire clair */
+  --accent-bg: #f1f1f4;
+  --accent-text: var(--primary);
+  /* Aplat sombre */
+  --invert-bg: #1f2937;
+  --invert-text: #ffffff;
+  --invert-highlight: #ffd84d;
+
+  /* Polices */
+  --font-heading: 'Helvetica Neue', Arial, sans-serif;
+  --font-body: 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'DejaVu Sans Mono', monospace;
+
+  /* Marges */
+  --margin-x: 90px;
+  --margin-top: 150px;
+  --margin-bottom: 80px;
+
+  width: 1280px;
+  height: 720px;
+  box-sizing: border-box;
+  padding: var(--margin-top) var(--margin-x) var(--margin-bottom) var(--margin-x);
+  font-family: var(--font-body);
+  font-size: 26px;
+  line-height: 1.45;
+  color: var(--text);
+  background-color: var(--background);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  position: relative;
+}
+
+/* ---------- Titres ---------- */
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--primary);
+  margin: 0 0 0.35em 0;
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: 54px;
+  font-weight: 200;
+}
+
+h2 {
+  font-size: 40px;
+  font-weight: 700;
+}
+
+/* Chapô sous le titre */
+h3 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-top: -0.2em;
+}
+
+h4 {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+h5, h6 {
+  font-size: 20px;
+  font-weight: 700;
+  text-transform: none;
+}
+
+/* Titre léger avec une partie en gras : « # Début **fin en gras** » */
+h1 strong, h2 strong {
+  font-weight: 700;
+}
+
+h2 + h3 {
+  margin-top: -0.15em;
+}
+
+/* ---------- Texte courant ---------- */
+
+p, ul, ol, table, pre, blockquote {
+  margin: 0 0 0.6em 0;
+}
+
+strong {
+  font-weight: 700;
+  color: var(--primary);
+}
+
+em {
+  font-style: italic;
+}
+
+a {
+  color: var(--primary);
+  text-decoration-color: var(--link-underline);
+  text-underline-offset: 3px;
+}
+
+mark {
+  background: var(--mark-bg);
+  color: inherit;
+  padding: 0 0.15em;
+}
+
+ul, ol {
+  padding-left: 1.4em;
+}
+
+li + li {
+  margin-top: 0.3em;
+}
+
+li > ul, li > ol {
+  margin-top: 0.25em;
+  margin-bottom: 0;
+  font-size: 0.9em;
+}
+
+/* ---------- Code ---------- */
+
+code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background: var(--code-bg);
+  color: var(--primary);
+  padding: 0.1em 0.35em;
+  border-radius: 3px;
+}
+
+pre {
+  background: var(--code-bg);
+  border-left: 5px solid var(--primary);
+  padding: 16px 22px;
+  font-size: 20px;
+  line-height: 1.4;
+  overflow: hidden;
+}
+
+pre code {
+  background: none;
+  padding: 0;
+  font-size: 1em;
+  color: var(--code-text);
+}
+
+/* ---------- Tableaux ---------- */
+
+table {
+  border-collapse: collapse;
+  font-size: 22px;
+  width: auto;
+}
+
+th {
+  background: var(--primary);
+  color: #fff;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  text-align: left;
+  padding: 8px 16px;
+}
+
+td {
+  padding: 7px 16px;
+  border-bottom: 1px solid var(--table-border);
+}
+
+tr:nth-child(even) td {
+  background: var(--table-stripe);
+}
+
+/* ---------- Citations ---------- */
+
+blockquote {
+  border-left: 5px solid var(--quote-border);
+  padding: 0.2em 0 0.2em 0.9em;
+  margin-left: 0;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  color: var(--primary);
+}
+
+blockquote > :last-child {
+  margin-bottom: 0;
+}
+
+/* ---------- Images ---------- */
+
+img {
+  max-width: 100%;
+  background-color: transparent;
+}
+
+figure {
+  margin: 0;
+}
+
+/* ---------- En-tête, pied de page ---------- */
+
+header {
+  position: absolute;
+  top: 46px;
+  left: var(--margin-x);
+  right: var(--margin-x);
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--primary);
+  text-align: right;
+}
+
+footer {
+  position: absolute;
+  left: var(--margin-x);
+  bottom: 26px;
+  font-family: var(--font-heading);
+  font-size: 15px;
+  color: var(--primary);
+}
+
+/* ---------- Classes utilitaires (avec --html) ---------- */
+
+.primary { color: var(--primary); }
+.small { font-size: 0.75em; }
+.source { font-size: 15px; color: var(--muted); position: absolute; bottom: 58px; left: var(--margin-x); }
+
+/* Chiffre clé */
+.figure {
+  font-family: var(--font-heading);
+  font-weight: 200;
+  font-size: 110px;
+  line-height: 1.1;
+  color: var(--primary);
+  margin-bottom: 0.25em;
+}
+
+/* ================================================================
+ * Aplats : title, chapter, end
+ * ================================================================ */
+
+section.title,
+section.chapter,
+section.end {
+  background-color: var(--cover-bg);
+  color: var(--cover-text);
+}
+
+section.title h1, section.title h2, section.title h3, section.title h4, section.title h5, section.title h6,
+section.chapter h1, section.chapter h2, section.chapter h3, section.chapter h4, section.chapter h5, section.chapter h6,
+section.end h1, section.end h2, section.end h3, section.end h4, section.end h5, section.end h6,
+section.title strong, section.chapter strong, section.end strong,
+section.title a, section.chapter a, section.end a,
+section.title footer, section.chapter footer, section.end footer,
+section.title header, section.chapter header, section.end header {
+  color: var(--cover-text);
+}
+
+section.title mark, section.chapter mark, section.end mark {
+  background: none;
+  color: var(--cover-highlight);
+}
+
+section.title::after, section.chapter::after, section.end::after,
+section.title[data-marpit-pagination]::after,
+section.chapter[data-marpit-pagination]::after,
+section.end[data-marpit-pagination]::after {
+  display: none;
+}
+
+section.title blockquote, section.chapter blockquote, section.end blockquote {
+  color: var(--cover-text);
+  border-left-color: var(--cover-highlight);
+}
+
+/* Couverture */
+section.title {
+  padding: 80px 110px;
+  justify-content: center;
+}
+
+/* Surtitre : h6 placé avant le h1 */
+section.title h6 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 0.6em;
+}
+
+section.title h1 {
+  font-size: 62px;
+  font-weight: 200;
+  line-height: 1.1;
+  margin-bottom: 0.4em;
+}
+
+section.title h1 strong {
+  font-weight: 700;
+}
+
+/* Sous-titre */
+section.title h2 {
+  font-size: 30px;
+  font-weight: 300;
+}
+
+/* Date / lieu / auteur·ices : paragraphes en gras */
+section.title p {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 20px;
+  margin: 0 0 0.2em 0;
+}
+
+/* Intercalaire de partie */
+section.chapter {
+  padding: 80px 110px;
+  justify-content: center;
+}
+
+section.chapter h1 {
+  font-size: 58px;
+  font-weight: 200;
+}
+
+section.chapter h2 {
+  font-size: 30px;
+  font-weight: 300;
+}
+
+/* Numéro de partie (ex. « 01 ») : h6 */
+section.chapter h6 {
+  font-size: 90px;
+  font-weight: 200;
+  line-height: 1;
+  color: var(--cover-highlight);
+  margin-bottom: 0.2em;
+}
+
+/* Clôture */
+section.end {
+  padding: 80px 110px;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+section.end h1 {
+  font-weight: 200;
+}
+
+/* ================================================================
+ * Aplats secondaires : accent (clair), invert (sombre)
+ * ================================================================ */
+
+section.accent {
+  background-color: var(--accent-bg);
+  color: var(--accent-text);
+}
+
+section.accent h1, section.accent h2, section.accent h3,
+section.accent strong, section.accent footer, section.accent header {
+  color: var(--accent-text);
+}
+
+section.invert {
+  background-color: var(--invert-bg);
+  color: var(--invert-text);
+}
+
+section.invert h1, section.invert h2, section.invert h3,
+section.invert strong, section.invert footer, section.invert header, section.invert a {
+  color: var(--invert-text);
+}
+
+section.invert mark {
+  color: var(--invert-highlight);
+  background: none;
+}
+
+section.accent, section.invert {
+  justify-content: center;
+}
+
+section.invert blockquote {
+  color: var(--invert-text);
+  border-left-color: var(--invert-highlight);
+  font-size: 1.4em;
+  font-weight: 300;
+}
+
+section.accent blockquote {
+  color: var(--accent-text);
+  border-left-color: var(--accent-text);
+  font-size: 1.4em;
+  font-weight: 300;
+}
+
+/* ================================================================
+ * Mises en page de contenu
+ * ================================================================ */
+
+/* Colonne étroite à gauche (accroche, sommaire) : 1er blockquote de la diapo */
+section.aside {
+  padding-left: 440px;
+}
+
+section.aside > blockquote:first-of-type {
+  position: absolute;
+  top: var(--margin-top);
+  left: var(--margin-x);
+  width: 290px;
+  border: none;
+  padding: 0;
+  font-size: 18px;
+  line-height: 1.9;
+  font-weight: 700;
+}
+
+/* Deux colonnes : <div class="col">…</div><div class="col">…</div> */
+section.columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto 1fr;
+  column-gap: 60px;
+  align-content: start;
+}
+
+section.columns > h1,
+section.columns > h2,
+section.columns > h3 {
+  grid-column: 1 / -1;
+}
+
+section.center {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding-top: 110px;
+}
+
+section.center ul, section.center ol {
+  text-align: left;
+}
+
+/* Image pleine page : ni habillage ni pagination */
+section.full {
+  background-image: none;
+}
+
+section.full::after,
+section.full[data-marpit-pagination]::after {
+  display: none;
+}
+
+/* ================================================================
+ * Thème neutral
+ * ================================================================ */
+
+section {
+  /* Palette : ardoise + un accent bleu */
+  --primary: #1e293b;
+  --accent: #2563eb;
+  --text: #334155;
+  --muted: #64748b;
+  --background: #ffffff;
+  --mark-bg: #fef08a;
+  --code-bg: #f1f5f9;
+  --code-text: #0f172a;
+  --table-border: #e2e8f0;
+  --table-stripe: #f8fafc;
+  --cover-bg: #1e293b;
+  --cover-text: #ffffff;
+  --cover-highlight: #93c5fd;
+  --accent-bg: #eff6ff;
+  --accent-text: #1e3a8a;
+  --invert-bg: #0f172a;
+  --invert-text: #ffffff;
+  --invert-highlight: #fbbf24;
+
+  /* Polices système : aucun fichier embarqué, aucune dépendance réseau */
+  --font-heading: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Liberation Sans', sans-serif;
+  --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Liberation Sans', sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace;
+
+  /* Filet d'accent en haut à gauche */
+  background-image: linear-gradient(var(--accent), var(--accent));
+  background-repeat: no-repeat;
+  background-position: var(--margin-x) 70px;
+  background-size: 64px 4px;
+}
+
+/* Les polices système n'ont pas toujours de graisse extra-light */
+h1, section.title h1, section.chapter h1, section.end h1, .figure {
+  font-weight: 300;
+}
+
+section.chapter h6 {
+  font-weight: 300;
+}
+
+/* ---------- Listes ---------- */
+
+ul > li::marker, ol > li::marker {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+section.title li::marker, section.chapter li::marker, section.end li::marker {
+  color: var(--cover-highlight);
+}
+
+section.accent li::marker {
+  color: var(--accent-text);
+}
+
+section.invert li::marker {
+  color: var(--invert-highlight);
+}
+
+/* ---------- Coloration syntaxique (highlight.js) ---------- */
+
+.hljs-keyword, .hljs-selector-tag, .hljs-built_in { color: #1d4ed8; font-weight: 600; }
+.hljs-string, .hljs-attr-value { color: #047857; }
+.hljs-number, .hljs-literal { color: #b45309; }
+.hljs-comment, .hljs-quote { color: #64748b; font-style: italic; }
+.hljs-title, .hljs-section, .hljs-function { color: #7c3aed; }
+.hljs-attr, .hljs-attribute, .hljs-variable, .hljs-property { color: #be123c; }
+.hljs-meta, .hljs-type { color: #0e7490; }
+
+/* ---------- Pagination « 2 / 7 » en bas à droite ---------- */
+
+section[data-marpit-pagination]::after {
+  content: attr(data-marpit-pagination) ' / ' attr(data-marpit-pagination-total);
+  position: absolute;
+  right: var(--margin-x);
+  bottom: 26px;
+  left: auto;
+  top: auto;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-heading);
+  font-size: 15px;
+  color: var(--muted);
+}
+
+section.accent[data-marpit-pagination]::after {
+  color: var(--accent-text);
+}
+
+section.invert[data-marpit-pagination]::after {
+  color: var(--invert-text);
+}
+
+/* ---------- Classes utilitaires propres au thème ---------- */
+
+.accent-color { color: var(--accent); }
+
+/* ---------- Aplats ---------- */
+
+/* Filet d'accent sur les aplats sombres */
+section.title, section.chapter {
+  background-image: linear-gradient(var(--cover-highlight), var(--cover-highlight));
+  background-position: 110px 70px;
+}
+
+section.end, section.accent, section.invert, section.full {
+  background-image: none;
+}
