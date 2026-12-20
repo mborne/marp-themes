@@ -138,6 +138,13 @@ par le socle commun, puis embarque en data URI toute référence
 Note : Marpit supprime `content` des règles `::after` des thèmes ; pour
 masquer la pagination, utiliser `display: none`.
 
+## Contribuer
+
+Les conventions du dépôt (structure, contrat commun des thèmes, ajout d'un
+thème, commandes, polices et logos, langue, Git et versions) sont décrites
+dans [`AGENTS.md`](AGENTS.md), lu aussi par les agents de code (`CLAUDE.md`
+y renvoie).
+
 ## Licence
 
 Code et CSS sous licence [MIT](LICENSE). Les logos présents dans
