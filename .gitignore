@@ -1,0 +1,5 @@
+node_modules/
+build/
+*.pdf
+*.pptx
+.DS_Store

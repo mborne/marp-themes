@@ -1,0 +1,4 @@
+{
+  "markdown.marp.themes": ["./dist/geodata-paris.css"],
+  "markdown.marp.enableHtml": true
+}

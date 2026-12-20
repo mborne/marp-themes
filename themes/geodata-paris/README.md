@@ -1,0 +1,69 @@
+# geodata-paris
+
+Thème Marp inspiré de la
+[charte graphique de Géodata Paris](https://geodata-paris.fr/fr/charte-graphique-et-outils)
+(octobre 2025) : bleu `#2b317f`, titres Raleway extra-light / bold, texte
+Roboto, logo, courbes de niveau, pagination « 02 / 35 ».
+
+![Aperçu du thème geodata-paris](examples/apercu.png)
+
+Exemple complet : [`examples/exemple.md`](examples/exemple.md).
+
+## En-tête
+
+```markdown
+---
+marp: true
+theme: geodata-paris
+paginate: true
+lang: fr
+title: Titre de la présentation
+footer: Nom de l'événement — JJ/MM/AAAA
+---
+```
+
+Les polices Raleway, Roboto et Roboto Mono sont chargées depuis Google Fonts :
+sans réseau, les installer localement, sinon le rendu bascule sur Arial.
+
+## Mises en page
+
+Appliquer avec `<!-- _class: nom -->` en tête de diapositive.
+
+| Classe | Rôle | Structure Markdown attendue |
+| --- | --- | --- |
+| `titre` | Couverture, aplat bleu | `###### surtitre` (facultatif), `# Début du titre **fin en gras**`, `## sous-titre` (facultatif), paragraphes = date / lieu / auteur·ices (alignés à droite) |
+| *(aucune)* | Contenu standard, fond blanc | `## Titre`, `### chapô` (facultatif), texte, listes, tableaux, code, images |
+| `aside` | Contenu + colonne étroite à gauche (accroches, sommaire) | le **premier** blockquote `> …` devient la colonne de gauche, puis `## Titre`… |
+| `colonnes` | Deux colonnes (requiert `--html`) | `## Titre` puis `<div class="col">` … `</div>` ×2 (lignes vides autour du Markdown) |
+| `centre` | Message ou chiffre clé centré | `<div class="chiffre">93 %</div>` + `### légende` |
+| `chapitre` | Intercalaire de partie, aplat bleu | `###### 01` (numéro, en jaune), `# Titre **de partie**`, `## sous-titre` |
+| `sable` | Mise en avant sur aplat secondaire sable doré | titre + liste courte, ou citation `>` |
+| `violet` | Mise en avant sur aplat secondaire violet foncé | titre + liste courte, ou citation `>` |
+| `fin` | Clôture, aplat bleu centré | `# **Merci**`, contacts |
+| `plein` | Image pleine page sans logo ni pagination | `![bg](image.jpg)` |
+
+Directives utiles : `<!-- _paginate: skip -->` (couverture, clôture),
+`<!-- _paginate: hold -->` (intercalaires non comptés),
+`<!-- _footer: "" -->` (masquer le pied de page).
+
+Classes de texte (HTML) : `.bleu`, `.violet`, `.mauve`, `.orange`,
+`.magenta`, `.brique`, `.framboise`, `.jaune`, `.petit`, `.source` (mention
+de source en bas de diapo), `.chiffre`. `<mark>` surligne en jaune pâle (en
+jaune sur les aplats bleus).
+
+Les couleurs de la charte sont exposées en variables CSS `--gp-*` (ex.
+`var(--gp-bleu)`).
+
+## Règles d'usage
+
+Le thème ne fait que la mise en forme. Les règles d'écriture de la marque
+(nom « Géodata Paris », usage des couleurs d'accent, logos des tutelles…)
+sont décrites dans la skill
+[marp-geodata](https://github.com/mborne/skills/tree/main/skills/marp-geodata).
+
+## Logos
+
+Les logos de [`assets/`](assets/) sont la propriété de Géodata Paris et sont
+repris tels que publiés sur
+<https://geodata-paris.fr/fr/charte-graphique-et-outils>. Ils ne sont pas
+couverts par la licence MIT du dépôt.
