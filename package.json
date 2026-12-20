@@ -27,7 +27,8 @@
     "examples/",
     "themes/*/README.md",
     "themes/*/examples/apercu.png",
-    "themes/*/assets/fonts/OFL-*.txt"
+    "themes/*/assets/fonts/OFL-*.txt",
+    "themes/*/skill/**"
   ],
   "exports": {
     "./geodata-paris.css": "./dist/geodata-paris.css",

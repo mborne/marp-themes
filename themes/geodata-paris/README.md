@@ -82,12 +82,45 @@ Les couleurs de la charte sont exposées en variables CSS `--gp-*` (ex.
 > [#1](https://github.com/mborne/marp-themes/issues/1) pour la
 > correspondance.
 
-## Règles d'usage
+## Règles d'usage et skill `marp-geodata-paris`
 
 Le thème ne fait que la mise en forme. Les règles d'écriture de la marque
 (nom « Géodata Paris », usage des couleurs d'accent, logos des tutelles…)
-sont décrites dans la skill
-[marp-geodata](https://github.com/mborne/skills/tree/main/skills/marp-geodata).
+sont portées par la skill [`marp-geodata-paris`](skill/marp-geodata-paris/SKILL.md),
+avec une synthèse de la charte dans
+[`references/charte.md`](skill/marp-geodata-paris/references/charte.md).
+Cette skill, destinée aux agents de code (Claude Code…), ne contient pas de
+copie du thème : elle utilise `dist/geodata-paris.css`.
+
+L'avertissement d'usage ci-dessus s'applique aussi aux présentations
+produites avec la skill.
+
+### Installer la skill
+
+Lier (ou copier) le dossier de la skill dans `~/.claude/skills/` (skills
+personnelles) ou dans `.claude/skills/` d'un projet. Depuis un clone du
+dépôt, un lien symbolique suit les évolutions du thème et permet à la skill
+de trouver `dist/geodata-paris.css` dans le clone :
+
+```bash
+git clone https://github.com/mborne/marp-themes.git
+mkdir -p ~/.claude/skills
+ln -s "$PWD/marp-themes/themes/geodata-paris/skill/marp-geodata-paris" ~/.claude/skills/marp-geodata-paris
+```
+
+Dans un projet qui dépend du paquet (`npm install --save-dev
+github:mborne/marp-themes#vX.Y.Z`), la skill est aussi fournie dans
+`node_modules/@mborne/marp-themes/themes/geodata-paris/skill/marp-geodata-paris/`.
+Une copie isolée de la skill télécharge le thème depuis jsDelivr.
+
+Exemple de demande : « fais-moi des slides marp pour mon cours à
+l'ENSG ».
+
+> [!NOTE]
+> Cette skill remplace `marp-geodata` du dépôt
+> [mborne/skills](https://github.com/mborne/skills), qui embarquait sa
+> propre copie du thème sous le nom `geodata` et des classes en français :
+> la correspondance des classes figure dans le `SKILL.md`.
 
 ## Logos
 
