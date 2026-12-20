@@ -31,15 +31,18 @@ paginate: true
 ---
 ```
 
-### Paquet npm
+### Dépendance npm (tag Git)
+
+Le paquet `@mborne/marp-themes` n'est pas publié sur le registre npm :
+le référencer par un tag du dépôt GitHub.
 
 ```bash
-npm install --save-dev @mborne/marp-themes @marp-team/marp-cli
+npm install --save-dev github:mborne/marp-themes#v0.1.0 @marp-team/marp-cli
 npx marp --html --theme-set node_modules/@mborne/marp-themes/dist/ deck.md -o deck.pdf
 ```
 
-Les CSS sont aussi servis par les CDN npm, par exemple
-<https://cdn.jsdelivr.net/npm/@mborne/marp-themes/dist/geodata-paris.css>.
+Les CSS d'un tag sont aussi servis par jsDelivr, par exemple
+<https://cdn.jsdelivr.net/gh/mborne/marp-themes@v0.1.0/dist/geodata-paris.css>.
 
 ### Marp CLI depuis un clone
 
@@ -63,7 +66,7 @@ chemin local (copie du CSS ou `node_modules`) :
 ```json
 {
   "markdown.marp.themes": [
-    "https://cdn.jsdelivr.net/npm/@mborne/marp-themes@0/dist/geodata-paris.css"
+    "https://cdn.jsdelivr.net/gh/mborne/marp-themes@v0.1.0/dist/geodata-paris.css"
   ],
   "markdown.marp.enableHtml": true
 }
@@ -87,8 +90,9 @@ npm run examples   # build + rendu HTML des exemples dans build/
 npm run watch      # serveur de prévisualisation des exemples
 ```
 
-Publication : `npm version patch|minor` puis `npm publish` (le build est
-relancé par `prepack`).
+Nouvelle version : `npm version patch|minor` (met à jour `package.json`,
+commite et crée le tag `vX.Y.Z`), puis `git push --follow-tags`. Vérifier
+que `dist/` est à jour (`npm run build`) avant.
 
 `scripts/build.mjs` embarque en data URI toute référence `url("assets/…")`
 du CSS source. `dist/` est versionné pour pouvoir utiliser les thèmes sans

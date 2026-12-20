@@ -1,6 +1,7 @@
 {
   "name": "@mborne/marp-themes",
   "version": "0.1.0",
+  "private": true,
   "description": "Thèmes Marp (Markdown → HTML/PDF/PPTX), dont geodata-paris (charte graphique de Géodata Paris)",
   "keywords": [
     "marp",
@@ -29,9 +30,6 @@
     "./geodata-paris.css": "./dist/geodata-paris.css",
     "./dist/*": "./dist/*",
     "./package.json": "./package.json"
-  },
-  "publishConfig": {
-    "access": "public"
   },
   "scripts": {
     "build": "node scripts/build.mjs",
