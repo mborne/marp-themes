@@ -26,6 +26,20 @@ changer de thème ne demande pas de retoucher le Markdown.
 | [geodata-paris](themes/geodata-paris/README.md) | Charte graphique de [Géodata Paris](https://geodata-paris.fr/fr/charte-graphique-et-outils) (octobre 2025). |
 | [neutral](themes/neutral/README.md) | Thème sobre sans identité d'organisme (palette ardoise, polices système), libre d'usage. |
 
+## Prendre en main
+
+Le deck [`examples/prise-en-main.md`](examples/prise-en-main.md) est à la
+fois une formation et une démonstration : il présente Marp et ce dépôt,
+guide l'installation et l'export, puis montre les syntaxes Marp et chaque
+mise en page en affichant sur la diapositive le Markdown qui la produit.
+Il s'affiche avec tous les thèmes : changer la ligne `theme:` de l'en-tête
+ou forcer le thème à l'export.
+
+```bash
+npx -y @marp-team/marp-cli@latest --html --allow-local-files --theme-set dist/ \
+  --theme geodata-paris -o prise-en-main.pdf -- examples/prise-en-main.md
+```
+
 ## Utilisation
 
 Les thèmes prêts à l'emploi sont dans [`dist/`](dist/) : un fichier CSS
@@ -92,17 +106,25 @@ themes/_shared/
 themes/<nom>/
 ├── <nom>.base.css   # source du thème (@theme <nom>, inclut le socle commun)
 ├── assets/          # images référencées par url("assets/…")
-├── examples/        # deck de démonstration + aperçu
+├── examples/        # apercu.png, généré par npm run preview
 └── README.md
 dist/<nom>.css       # généré : ne pas éditer
+examples/
+├── prise-en-main.md # deck de formation, commun à tous les thèmes
+└── assets/          # images du deck
 ```
 
 ```bash
 npm install
 npm run build      # themes/*/<nom>.base.css → dist/<nom>.css
-npm run examples   # build + rendu HTML des exemples dans build/
-npm run watch      # serveur de prévisualisation des exemples
+npm run examples   # build + rendu HTML du deck avec chaque thème : build/<nom>/
+npm run preview    # idem + régénère themes/<nom>/examples/apercu.png
+npm run watch      # serveur de prévisualisation du deck
 ```
+
+`npm run preview` requiert Chrome ou Chromium (`CHROME_PATH` si le
+navigateur n'est pas trouvé). Les diapositives de la planche d'aperçu sont
+listées dans `scripts/examples.mjs`.
 
 Nouvelle version : `npm version patch|minor` (met à jour `package.json`,
 commite et crée le tag `vX.Y.Z`), puis `git push --follow-tags`. Vérifier

@@ -24,8 +24,9 @@
   "type": "module",
   "files": [
     "dist/",
+    "examples/",
     "themes/*/README.md",
-    "themes/*/examples/**",
+    "themes/*/examples/apercu.png",
     "themes/*/assets/fonts/OFL-*.txt"
   ],
   "exports": {
@@ -37,9 +38,9 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "prepack": "npm run build",
-    "examples": "npm run build && marp --html --allow-local-files --theme-set dist/ --input-dir themes/ --output build/",
-    "preview": "npm run build && marp --html --theme-set dist/ --images png themes/geodata-paris/examples/exemple.md -o build/apercu/exemple.png",
-    "watch": "marp --html --theme-set dist/ --server themes/"
+    "examples": "npm run build && node scripts/examples.mjs",
+    "preview": "npm run build && node scripts/examples.mjs --preview",
+    "watch": "marp --html --theme-set dist/ --server examples/"
   },
   "devDependencies": {
     "@marp-team/marp-cli": "^4.5.1"

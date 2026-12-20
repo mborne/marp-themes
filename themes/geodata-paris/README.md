@@ -16,7 +16,10 @@ Roboto, logo, courbes de niveau, pagination « 02 / 35 ».
 
 ![Aperçu du thème geodata-paris](examples/apercu.png)
 
-Exemple complet : [`examples/exemple.md`](examples/exemple.md).
+Exemple complet et formation à Marp :
+[`examples/prise-en-main.md`](../../examples/prise-en-main.md), deck commun à
+tous les thèmes (remplacer `theme: neutral` par `theme: geodata-paris`, ou exporter
+avec `--theme geodata-paris`).
 
 ## En-tête
 
