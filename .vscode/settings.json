@@ -3,5 +3,5 @@
     "./dist/geodata-paris.css",
     "./dist/neutral.css"
   ],
-  "markdown.marp.enableHtml": true
+  "markdown.marp.html": "all"
 }

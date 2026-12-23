@@ -1,6 +1,6 @@
 {
   "name": "@mborne/marp-themes",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "private": true,
   "description": "Thèmes Marp (Markdown → HTML/PDF/PPTX) : geodata-paris (charte graphique de Géodata Paris) et neutral",
   "keywords": [

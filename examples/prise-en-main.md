@@ -103,13 +103,13 @@ Dans `.vscode/settings.json`, déclarer le thème par son URL ou un chemin local
 ```json
 {
   "markdown.marp.themes": [
-    "https://cdn.jsdelivr.net/gh/mborne/marp-themes@v0.2.0/dist/neutral.css"
+    "https://cdn.jsdelivr.net/gh/mborne/marp-themes@v0.2.1/dist/neutral.css"
   ],
-  "markdown.marp.enableHtml": true
+  "markdown.marp.html": "all"
 }
 ```
 
-`enableHtml` est nécessaire pour les mises en page en colonnes.
+Le réglage `"markdown.marp.html": "all"` est nécessaire pour les mises en page en colonnes.
 
 ---
 
@@ -121,7 +121,7 @@ npx @marp-team/marp-cli --html --theme-set dist/ deck.md -o deck.html
 npx @marp-team/marp-cli --html --theme-set dist/ deck.md -o deck.pdf
 
 # dans un projet : dépendance par tag Git
-npm install --save-dev github:mborne/marp-themes#v0.2.0 @marp-team/marp-cli
+npm install --save-dev github:mborne/marp-themes#v0.2.1 @marp-team/marp-cli
 npx marp --html --theme-set node_modules/@mborne/marp-themes/dist/ deck.md
 ```
 
