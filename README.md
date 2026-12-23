@@ -18,10 +18,7 @@ Thèmes [Marp](https://marp.app/) (Markdown → HTML / PDF / PPTX).
 > - Some themes reproduce the visual identity of an organization: their use
 >   is subject to authorization (see
 >   [Usage soumis à autorisation](#usage-soumis-à-autorisation)).
->
-> These themes are interpretations of visual identity guidelines for Marp:
-> they are not official tools of the organizations mentioned and do not
-> replace their official templates.
+> - Themes are unofficial implementations of visual identity guidelines.
 
 ## Principes
 
