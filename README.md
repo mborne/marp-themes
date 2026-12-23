@@ -3,9 +3,10 @@
 Thèmes [Marp](https://marp.app/) (Markdown → HTML / PDF / PPTX).
 
 > [!WARNING]
-> **Dépôt expérimental, à usage personnel.** Ce dépôt est public pour
-> faciliter le partage et la consultation, mais il n'a pas vocation, dans
-> un premier temps, à être utilisé par des tiers :
+> **Dépôt expérimental, à usage personnel, pour la mise en forme de supports
+> de cours.** Ce dépôt est public pour faciliter le partage et la
+> consultation, mais il n'a pas vocation, dans un premier temps, à être
+> utilisé par des tiers :
 >
 > - pas de support, ni de garantie de suivi ;
 > - classes, variables et noms de thèmes susceptibles de changer sans
@@ -22,9 +23,9 @@ Thèmes [Marp](https://marp.app/) (Markdown → HTML / PDF / PPTX).
 > marque : voir l'avertissement du README de chaque thème.
 
 > [!WARNING]
-> **Experimental repository, for personal use.** This repository is public
-> for sharing and reference, but it is not intended, for now, to be used by
-> third parties:
+> **Experimental repository, for personal use, to format course materials.**
+> This repository is public for sharing and reference, but it is not
+> intended, for now, to be used by third parties:
 >
 > - no support, no guarantee of maintenance;
 > - classes, variables and theme names may change without notice while the
