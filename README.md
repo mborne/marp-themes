@@ -3,26 +3,6 @@
 Thèmes [Marp](https://marp.app/) (Markdown → HTML / PDF / PPTX).
 
 > [!WARNING]
-> **Dépôt expérimental, à usage personnel, pour la mise en forme de supports
-> de cours.** Ce dépôt est public pour faciliter le partage et la
-> consultation, mais il n'a pas vocation, dans un premier temps, à être
-> utilisé par des tiers :
->
-> - Aucun support ni suivi n'est garanti.
-> - Les classes, variables et noms de thèmes peuvent changer sans préavis
->   tant que la version est en `0.x`.
-> - Les issues et PR externes ne seront pas traitées.
-> - Le contenu est en grande partie généré par IA (voir
->   [Contenu généré par IA](#contenu-généré-par-ia)).
-> - Certains thèmes reproduisent l'identité visuelle d'un organisme : leur
->   usage est soumis à autorisation (voir
->   [Usage soumis à autorisation](#usage-soumis-à-autorisation)).
->
-> Ces thèmes sont des interprétations de chartes graphiques pour Marp : ils
-> ne constituent pas des outils officiels des organismes cités et ne
-> remplacent pas leurs modèles officiels.
-
-> [!WARNING]
 > **Experimental repository, for personal use, to format course materials.**
 > This repository is public for sharing and reference, but it is not
 > intended, for now, to be used by third parties:
@@ -31,11 +11,13 @@ Thèmes [Marp](https://marp.app/) (Markdown → HTML / PDF / PPTX).
 > - Classes, variables and theme names may change without notice while the
 >   version is `0.x`.
 > - External issues and PRs will not be addressed.
+> - Everything else in this repository (documentation, examples, skill) is
+>   written in French.
 > - Most of the content is AI-generated (see
->   [Contenu généré par IA](#contenu-généré-par-ia), in French).
+>   [Contenu généré par IA](#contenu-généré-par-ia)).
 > - Some themes reproduce the visual identity of an organization: their use
 >   is subject to authorization (see
->   [Usage soumis à autorisation](#usage-soumis-à-autorisation), in French).
+>   [Usage soumis à autorisation](#usage-soumis-à-autorisation)).
 >
 > These themes are interpretations of visual identity guidelines for Marp:
 > they are not official tools of the organizations mentioned and do not

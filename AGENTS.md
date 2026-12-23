@@ -135,6 +135,9 @@ Listes à puces (README, AGENTS.md, deck, skills) :
 - Classes CSS, variables CSS, noms de thèmes et de fichiers de code :
   **anglais**. Les noms de fichiers d'exemples peuvent rester en français
   (`prise-en-main.md`, `apercu.png`).
+- Seul l'avertissement en tête du README racine est en anglais, pour les
+  lecteurs non francophones : il signale que le reste du dépôt est en
+  français.
 
 ## Git et versions
 
