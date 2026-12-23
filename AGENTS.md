@@ -143,5 +143,5 @@ et à intégrer à ce dépôt sous le nom `marp-geodata-paris`
 ## Contenu généré par IA
 
 Une grande partie du dépôt est produite avec l'assistance d'une IA.
-L'avertissement du README racine (« Contenu généré par IA ») doit être
-conservé.
+La section « Contenu généré par IA » du README racine doit être
+conservée.

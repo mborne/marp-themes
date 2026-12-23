@@ -35,10 +35,6 @@ Thèmes [Marp](https://marp.app/) (Markdown → HTML / PDF / PPTX).
 > réservé aux personnes autorisées par cet organisme à communiquer sous sa
 > marque : voir l'avertissement du README de chaque thème.
 
-> [!CAUTION]
-> **Contenu généré par IA.** Le contenu de ce dépôt a été produit en grande
-> partie avec l'assistance d'une IA (Claude Code) sans relecture complète. Vérifiez les résultats avant toute diffusion.
-
 Tous les thèmes partagent les mêmes classes de mise en page (`title`,
 `chapter`, `aside`, `columns`, `center`, `accent`, `invert`, `end`, `full`) :
 changer de thème ne demande pas de retoucher le Markdown.
@@ -169,6 +165,12 @@ Les conventions du dépôt (structure, contrat commun des thèmes, ajout d'un
 thème, commandes, polices et logos, langue, Git et versions) sont décrites
 dans [`AGENTS.md`](AGENTS.md), lu aussi par les agents de code (`CLAUDE.md`
 y renvoie).
+
+## Contenu généré par IA
+
+Le contenu de ce dépôt a été produit en grande partie avec l'assistance
+d'une IA (Claude Code) sans relecture complète. Vérifiez les résultats
+avant toute diffusion.
 
 ## Licence
 
