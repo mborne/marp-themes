@@ -35,9 +35,13 @@ Thèmes [Marp](https://marp.app/) (Markdown → HTML / PDF / PPTX).
 > réservé aux personnes autorisées par cet organisme à communiquer sous sa
 > marque : voir l'avertissement du README de chaque thème.
 
+## Principes
+
 Tous les thèmes partagent les mêmes classes de mise en page (`title`,
 `chapter`, `aside`, `columns`, `center`, `accent`, `invert`, `end`, `full`) :
 changer de thème ne demande pas de retoucher le Markdown.
+
+## Thèmes
 
 | Thème                                           | Description                                                                                                 |
 | ----------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
