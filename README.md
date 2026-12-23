@@ -15,7 +15,8 @@ Thèmes [Marp](https://marp.app/) (Markdown → HTML / PDF / PPTX).
 > Ces thèmes sont des interprétations de chartes graphiques pour Marp : ils
 > ne constituent pas des outils officiels des organismes cités et ne
 > remplacent pas leurs modèles officiels.
->
+
+> [!WARNING]
 > **Experimental repository, for personal use.** This repository is public
 > for sharing and reference, but it is not intended, for now, to be used by
 > third parties:
