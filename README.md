@@ -15,6 +15,11 @@ Thèmes [Marp](https://marp.app/) (Markdown → HTML / PDF / PPTX).
 > Ces thèmes sont des interprétations de chartes graphiques pour Marp : ils
 > ne constituent pas des outils officiels des organismes cités et ne
 > remplacent pas leurs modèles officiels.
+>
+> **Usage soumis à autorisation.** Certains thèmes reproduisent l'identité
+> visuelle et les logos d'un organisme (ex. `geodata-paris`). Leur usage est
+> réservé aux personnes autorisées par cet organisme à communiquer sous sa
+> marque : voir l'avertissement du README de chaque thème.
 
 > [!WARNING]
 > **Experimental repository, for personal use.** This repository is public
@@ -29,12 +34,11 @@ Thèmes [Marp](https://marp.app/) (Markdown → HTML / PDF / PPTX).
 > These themes are interpretations of visual identity guidelines for Marp:
 > they are not official tools of the organizations mentioned and do not
 > replace their official templates.
-
-> [!IMPORTANT]
-> **Usage soumis à autorisation.** Certains thèmes reproduisent l'identité
-> visuelle et les logos d'un organisme (ex. `geodata-paris`). Leur usage est
-> réservé aux personnes autorisées par cet organisme à communiquer sous sa
-> marque : voir l'avertissement du README de chaque thème.
+>
+> **Use subject to authorization.** Some themes reproduce the visual
+> identity and logos of an organization (e.g. `geodata-paris`). Their use is
+> restricted to people authorized by that organization to communicate under
+> its brand: see the warning in each theme's README.
 
 ## Principes
 
