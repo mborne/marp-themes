@@ -14,15 +14,13 @@ Thèmes [Marp](https://marp.app/) (Markdown → HTML / PDF / PPTX).
 > - Les issues et PR externes ne seront pas traitées.
 > - Le contenu est en grande partie généré par IA (voir
 >   [Contenu généré par IA](#contenu-généré-par-ia)).
+> - Certains thèmes reproduisent l'identité visuelle d'un organisme : leur
+>   usage est soumis à autorisation (voir
+>   [Usage soumis à autorisation](#usage-soumis-à-autorisation)).
 >
 > Ces thèmes sont des interprétations de chartes graphiques pour Marp : ils
 > ne constituent pas des outils officiels des organismes cités et ne
 > remplacent pas leurs modèles officiels.
->
-> **Usage soumis à autorisation.** Certains thèmes reproduisent l'identité
-> visuelle et les logos d'un organisme (ex. `geodata-paris`). Leur usage est
-> réservé aux personnes autorisées par cet organisme à communiquer sous sa
-> marque : voir l'avertissement du README de chaque thème.
 
 > [!WARNING]
 > **Experimental repository, for personal use, to format course materials.**
@@ -35,15 +33,13 @@ Thèmes [Marp](https://marp.app/) (Markdown → HTML / PDF / PPTX).
 > - External issues and PRs will not be addressed.
 > - Most of the content is AI-generated (see
 >   [Contenu généré par IA](#contenu-généré-par-ia), in French).
+> - Some themes reproduce the visual identity of an organization: their use
+>   is subject to authorization (see
+>   [Usage soumis à autorisation](#usage-soumis-à-autorisation), in French).
 >
 > These themes are interpretations of visual identity guidelines for Marp:
 > they are not official tools of the organizations mentioned and do not
 > replace their official templates.
->
-> **Use subject to authorization.** Some themes reproduce the visual
-> identity and logos of an organization (e.g. `geodata-paris`). Their use is
-> restricted to people authorized by that organization to communicate under
-> its brand: see the warning in each theme's README.
 
 ## Principes
 
@@ -184,6 +180,13 @@ y renvoie).
 Le contenu de ce dépôt a été produit en grande partie avec l'assistance
 d'une IA (Claude Code) sans relecture complète. Vérifiez les résultats
 avant toute diffusion.
+
+## Usage soumis à autorisation
+
+Certains thèmes reproduisent l'identité visuelle et les logos d'un organisme
+(ex. `geodata-paris`). Leur usage est réservé aux personnes autorisées par
+cet organisme à communiquer sous sa marque : voir l'avertissement du README
+de chaque thème.
 
 ## Licence
 
