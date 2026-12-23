@@ -30,7 +30,7 @@ ordre :
 
    ```bash
    curl -fsSL -o geodata-paris.css \
-     https://cdn.jsdelivr.net/gh/mborne/marp-themes@v0.1.2/dist/geodata-paris.css
+     https://cdn.jsdelivr.net/gh/mborne/marp-themes@v0.2.0/dist/geodata-paris.css
    ```
 
 Dans la suite, `THEME` désigne le chemin de ce fichier.
