@@ -26,10 +26,26 @@ télécharge depuis jsDelivr.
 
 ## Installation
 
-Lier (ou copier) le dossier de la skill dans `~/.claude/skills/` (skills
-personnelles) ou dans `.claude/skills/` d'un projet. Depuis un clone du
-dépôt, un lien symbolique suit les évolutions du thème et permet à la skill
-de trouver `dist/geodata-paris.css` dans le clone :
+### Vercel Skills CLI (recommandé)
+
+Comme pour les skills de [mborne/skills](https://github.com/mborne/skills) :
+
+```bash
+# Dans le projet courant (.claude/skills/)
+npx skills add mborne/marp-themes --skill marp-geodata-paris -a claude-code
+
+# Pour toutes les sessions (~/.claude/skills/)
+npx skills add mborne/marp-themes --skill marp-geodata-paris -a claude-code -g
+```
+
+Seule la skill est copiée (`SKILL.md`, `references/`) : elle télécharge
+alors le thème depuis jsDelivr. `npx skills update` récupère les
+évolutions de la skill.
+
+### Lien depuis un clone
+
+Un lien symbolique suit les évolutions du dépôt et permet à la skill de
+trouver `dist/geodata-paris.css` dans le clone :
 
 ```bash
 git clone https://github.com/mborne/marp-themes.git
@@ -37,10 +53,11 @@ mkdir -p ~/.claude/skills
 ln -s "$PWD/marp-themes/themes/geodata-paris/skill/marp-geodata-paris" ~/.claude/skills/marp-geodata-paris
 ```
 
+### Dépendance npm
+
 Dans un projet qui dépend du paquet (`npm install --save-dev
 github:mborne/marp-themes#vX.Y.Z`), la skill est aussi fournie dans
 `node_modules/@mborne/marp-themes/themes/geodata-paris/skill/marp-geodata-paris/`.
-Une copie isolée de la skill télécharge le thème depuis jsDelivr.
 
 ## Historique
 
