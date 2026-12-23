@@ -106,53 +106,11 @@ chemin local (copie du CSS ou `node_modules`) :
 
 ## Développement
 
-```text
-themes/_shared/
-└── layout.css       # socle commun : structure et classes de mise en page
-themes/<nom>/
-├── <nom>.base.css   # source du thème (@theme <nom>, inclut le socle commun)
-├── assets/          # images référencées par url("assets/…")
-├── examples/        # apercu.png, généré par npm run preview
-├── skill/           # skill d'agent propre au thème (facultatif)
-└── README.md
-dist/<nom>.css       # généré : ne pas éditer
-examples/
-├── prise-en-main.md # deck de formation, commun à tous les thèmes
-└── assets/          # images du deck
-```
-
-```bash
-npm install
-npm run build      # themes/*/<nom>.base.css → dist/<nom>.css
-npm run examples   # build + rendu HTML du deck avec chaque thème : build/<nom>/
-npm run preview    # idem + régénère themes/<nom>/examples/apercu.png
-npm run watch      # serveur de prévisualisation du deck
-```
-
-`npm run preview` requiert Chrome ou Chromium (`CHROME_PATH` si le
-navigateur n'est pas trouvé). Les diapositives de la planche d'aperçu sont
-listées dans `scripts/examples.mjs`.
-
-Nouvelle version : `npm version patch|minor` (met à jour `package.json`,
-commite et crée le tag `vX.Y.Z`), puis `git push --follow-tags`. Vérifier
-que `dist/` est à jour (`npm run build`) avant.
-Mettre aussi à jour les tags cités dans ce README, dans le deck et dans la
-skill [`marp-geodata-paris`](themes/geodata-paris/skill/marp-geodata-paris/SKILL.md).
-
-`scripts/build.mjs` remplace chaque commentaire `/* @include _shared/layout.css */`
-par le socle commun, puis embarque en data URI toute référence
-`url("assets/…")` du CSS source. `dist/` est versionné pour pouvoir utiliser les thèmes sans
-étape de build.
-
-Note : Marpit supprime `content` des règles `::after` des thèmes ; pour
-masquer la pagination, utiliser `display: none`.
-
-## Contribuer
-
-Les conventions du dépôt (structure, contrat commun des thèmes, ajout d'un
-thème, commandes, polices et logos, langue, Git et versions) sont décrites
-dans [`AGENTS.md`](AGENTS.md), lu aussi par les agents de code (`CLAUDE.md`
-y renvoie).
+- [`CODING.md`](CODING.md) décrit la structure du dépôt, le build, les
+  aperçus, l'ajout d'un thème et la publication d'une version.
+- [`AGENTS.md`](AGENTS.md) fixe les règles de contribution (contrat commun
+  des thèmes, polices et logos, rédaction, langue, Git), pour les
+  contributeurs comme pour les agents de code (`CLAUDE.md` y renvoie).
 
 ## Contenu généré par IA
 
