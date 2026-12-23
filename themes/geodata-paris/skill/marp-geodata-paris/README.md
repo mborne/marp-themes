@@ -46,5 +46,8 @@ Une copie isolée de la skill télécharge le thème depuis jsDelivr.
 
 Cette skill remplace `marp-geodata` du dépôt
 [mborne/skills](https://github.com/mborne/skills), qui embarquait sa propre
-copie du thème sous le nom `geodata` et des classes en français : la
-correspondance des classes figure dans le [`SKILL.md`](SKILL.md).
+copie du thème sous le nom `geodata` et des classes en français. Elle en a
+été retirée ([mborne/skills#3](https://github.com/mborne/skills/pull/3)) :
+désinstaller l'ancienne skill (ex. `rm ~/.claude/skills/marp-geodata`) pour
+éviter qu'elle soit choisie à la place de celle-ci. La correspondance des
+classes figure dans le [`SKILL.md`](SKILL.md).
