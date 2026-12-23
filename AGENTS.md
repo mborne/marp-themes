@@ -118,6 +118,17 @@ Paris (nom de la marque, usage des couleurs, logos) relèvent de la skill
 et à intégrer à ce dépôt sous le nom `marp-geodata-paris`
 ([#6](https://github.com/mborne/marp-themes/issues/6)).
 
+## Rédaction
+
+Listes à puces (README, AGENTS.md, deck, skills) :
+
+- Une puce est une phrase : elle commence par une majuscule et se termine
+  par un point.
+- Pas de point-virgule en fin de puce, ni de phrase unique découpée en
+  puces.
+- Une puce qui commence par un nom de fichier ou un terme de code (ex.
+  `SKILL.md`) garde ce terme tel quel, puis suit la même règle.
+
 ## Langue
 
 - Documentation, commentaires, messages de commit, issues et PR : **français**.
