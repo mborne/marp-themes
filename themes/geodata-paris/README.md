@@ -92,10 +92,20 @@ pour sa présentation et son installation.
 
 ## Logos
 
-Les logos de [`assets/`](assets/) sont la propriété de Géodata Paris et sont
-repris tels que publiés sur
-<https://geodata-paris.fr/fr/charte-graphique-et-outils>. Ils ne sont pas
-couverts par la licence MIT du dépôt.
+Les logos de [`assets/`](assets/) sont la propriété de Géodata Paris. Ils ne
+sont pas couverts par la licence MIT du dépôt.
+
+Ce sont des copies exactes, sans modification, des fichiers téléchargeables
+dans la rubrique « Logos » de la page
+[Charte graphique et outils](https://geodata-paris.fr/fr/charte-graphique-et-outils) :
+
+| Fichier du dépôt | Fichier publié | SHA-256 |
+| --- | --- | --- |
+| [`geodata-paris-logo-couleur.png`](assets/geodata-paris-logo-couleur.png) | [Logo couleur Géodata Paris + baseline](https://geodata-paris.fr/files/ensg/2026-02/Ge%CC%81odata_Paris_baseline%402x.png) | `cd088817d2cc1f40f48f96e651d4e627aa6eae99099cbd243705cd7444d45f51` |
+| [`geodata-paris-logo-blanc.png`](assets/geodata-paris-logo-blanc.png) | [Logo blanc Géodata Paris + baseline](https://geodata-paris.fr/files/ensg/2026-02/Ge%CC%81odata_Paris_baseline%20blanc%402x.png) | `6ccd18ce69973af47cf104975876550fb40c954532e05c910083d253e06661e5` |
+
+Les empreintes ont été vérifiées le 23 décembre 2026 ; elles sont
+identiques pour les images embarquées dans `dist/geodata-paris.css`.
 
 ## Polices
 
