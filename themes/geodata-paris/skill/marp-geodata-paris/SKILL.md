@@ -30,7 +30,7 @@ ordre :
 
    ```bash
    curl -fsSL -o geodata-paris.css \
-     https://cdn.jsdelivr.net/gh/mborne/marp-themes@v0.2.0/dist/geodata-paris.css
+     https://cdn.jsdelivr.net/gh/mborne/marp-themes@v0.2.1/dist/geodata-paris.css
    ```
 
 Dans la suite, `THEME` désigne le chemin de ce fichier.
@@ -64,7 +64,7 @@ npx -y @marp-team/marp-cli@latest --html --theme-set "$THEME" -o deck.pptx -- de
 - Pour VS Code (extension Marp), déclarer le thème dans
   `.vscode/settings.json`, par une copie locale ou par l'URL jsDelivr :
   `"markdown.marp.themes": ["./geodata-paris.css"]`, et
-  `"markdown.marp.enableHtml": true`.
+  `"markdown.marp.html": "all"`.
 - Les polices Raleway, Roboto et Roboto Mono sont embarquées dans le thème :
   aucun accès réseau n'est nécessaire au rendu.
 - Si le navigateur n'est pas trouvé : `CHROME_PATH=$(which chromium)`.
