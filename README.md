@@ -42,9 +42,11 @@ Thèmes [Marp](https://marp.app/) (Markdown → HTML / PDF / PPTX).
 
 ## Principes
 
-Tous les thèmes partagent les mêmes classes de mise en page (`title`,
-`chapter`, `aside`, `columns`, `center`, `accent`, `invert`, `end`, `full`) :
-changer de thème ne demande pas de retoucher le Markdown.
+- Tous les thèmes partagent les mêmes classes de mise en page (`title`,
+  `chapter`, `aside`, `columns`, `center`, `accent`, `invert`, `end`,
+  `full`) : changer de thème ne demande pas de retoucher le Markdown.
+- Les thèmes prêts à l'emploi sont dans [`dist/`](dist/) : un fichier CSS
+  autonome par thème (logos et habillages embarqués en data URI).
 
 ## Thèmes
 
@@ -68,9 +70,6 @@ npx -y @marp-team/marp-cli@latest --html --allow-local-files --theme-set dist/ \
 ```
 
 ## Utilisation
-
-Les thèmes prêts à l'emploi sont dans [`dist/`](dist/) : un fichier CSS
-autonome par thème (logos et habillages embarqués en data URI).
 
 Dans l'en-tête du deck :
 
