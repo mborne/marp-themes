@@ -3,23 +3,32 @@
 Thèmes [Marp](https://marp.app/) (Markdown → HTML / PDF / PPTX).
 
 > [!WARNING]
-> **Dépôt expérimental.** Ces thèmes sont des interprétations de chartes
-> graphiques pour Marp : ils ne constituent pas des outils officiels des
-> organismes cités et ne remplacent pas leurs modèles officiels.
+> **Experimental repository, for personal use, to format course materials.**
+> This repository is public for sharing and reference, but it is not
+> intended, for now, to be used by third parties:
+>
+> - No support or maintenance is guaranteed.
+> - Classes, variables and theme names may change without notice while the
+>   version is `0.x`.
+> - External issues and PRs will not be addressed.
+> - Everything else in this repository (documentation, examples, skill) is
+>   written in French.
+> - Most of the content is AI-generated (see
+>   [Contenu généré par IA](#contenu-généré-par-ia)).
+> - Some themes reproduce the visual identity of an organization: their use
+>   is subject to authorization (see
+>   [Usage soumis à autorisation](#usage-soumis-à-autorisation)).
+> - Themes are unofficial implementations of visual identity guidelines.
 
-> [!IMPORTANT]
-> **Usage soumis à autorisation.** Certains thèmes reproduisent l'identité
-> visuelle et les logos d'un organisme (ex. `geodata-paris`). Leur usage est
-> réservé aux personnes autorisées par cet organisme à communiquer sous sa
-> marque : voir l'avertissement du README de chaque thème.
+## Principes
 
-> [!CAUTION]
-> **Contenu généré par IA.** Le contenu de ce dépôt a été produit en grande
-> partie avec l'assistance d'une IA (Claude Code) sans relecture complète. Vérifiez les résultats avant toute diffusion.
+- Tous les thèmes partagent les mêmes classes de mise en page (`title`,
+  `chapter`, `aside`, `columns`, `center`, `accent`, `invert`, `end`,
+  `full`) : changer de thème ne demande pas de retoucher le Markdown.
+- Les thèmes prêts à l'emploi sont dans [`dist/`](dist/) : un fichier CSS
+  autonome par thème (logos et habillages embarqués en data URI).
 
-Tous les thèmes partagent les mêmes classes de mise en page (`title`,
-`chapter`, `aside`, `columns`, `center`, `accent`, `invert`, `end`, `full`) :
-changer de thème ne demande pas de retoucher le Markdown.
+## Thèmes
 
 | Thème                                           | Description                                                                                                 |
 | ----------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
@@ -41,9 +50,6 @@ npx -y @marp-team/marp-cli@latest --html --allow-local-files --theme-set dist/ \
 ```
 
 ## Utilisation
-
-Les thèmes prêts à l'emploi sont dans [`dist/`](dist/) : un fichier CSS
-autonome par thème (logos et habillages embarqués en data URI).
 
 Dans l'en-tête du deck :
 
@@ -147,6 +153,19 @@ Les conventions du dépôt (structure, contrat commun des thèmes, ajout d'un
 thème, commandes, polices et logos, langue, Git et versions) sont décrites
 dans [`AGENTS.md`](AGENTS.md), lu aussi par les agents de code (`CLAUDE.md`
 y renvoie).
+
+## Contenu généré par IA
+
+Le contenu de ce dépôt a été produit en grande partie avec l'assistance
+d'une IA (Claude Code) sans relecture complète. Vérifiez les résultats
+avant toute diffusion.
+
+## Usage soumis à autorisation
+
+Certains thèmes reproduisent l'identité visuelle et les logos d'un organisme
+(ex. `geodata-paris`). Leur usage est réservé aux personnes autorisées par
+cet organisme à communiquer sous sa marque : voir l'avertissement du README
+de chaque thème.
 
 ## Licence
 

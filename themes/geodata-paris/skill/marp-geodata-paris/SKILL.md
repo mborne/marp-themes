@@ -93,9 +93,9 @@ clôture), `<!-- _paginate: hold -->` (intercalaires non comptés),
 
 Classes de texte (HTML) :
 
-- communes à tous les thèmes : `.primary` (bleu de la charte), `.small`,
-  `.source` (mention de source en bas de diapo), `.figure` (chiffre clé) ;
-- propres à `geodata-paris` (accents de la charte, non portables vers un
+- Communes à tous les thèmes : `.primary` (bleu de la charte), `.small`,
+  `.source` (mention de source en bas de diapo), `.figure` (chiffre clé).
+- Propres à `geodata-paris` (accents de la charte, non portables vers un
   autre thème) : `.blue`, `.purple`, `.mauve`, `.orange`, `.magenta`,
   `.brick`, `.raspberry`, `.yellow`.
 

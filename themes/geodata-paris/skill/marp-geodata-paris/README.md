@@ -7,10 +7,10 @@ mise en forme par le thème [`geodata-paris`](../../README.md) et règles
 d'écriture de la marque (nom « Géodata Paris », usage des couleurs d'accent,
 logos des tutelles…).
 
-- [`SKILL.md`](SKILL.md) : instructions de la skill (en-tête, mises en page,
-  règles de la charte, vérification) ;
-- [`references/charte.md`](references/charte.md) : synthèse de la charte
-  (nom, typographies, couleurs, logotype, gabarit).
+- [`SKILL.md`](SKILL.md) contient les instructions de la skill (en-tête,
+  mises en page, règles de la charte, vérification).
+- [`references/charte.md`](references/charte.md) synthétise la charte (nom,
+  typographies, couleurs, logotype, gabarit).
 
 Exemple de demande : « fais-moi des slides marp pour mon cours à
 l'ENSG ».

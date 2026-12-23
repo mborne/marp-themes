@@ -118,12 +118,26 @@ Paris (nom de la marque, usage des couleurs, logos) relèvent de la skill
 et à intégrer à ce dépôt sous le nom `marp-geodata-paris`
 ([#6](https://github.com/mborne/marp-themes/issues/6)).
 
+## Rédaction
+
+Listes à puces (README, AGENTS.md, deck, skills) :
+
+- Une puce est une phrase : elle commence par une majuscule et se termine
+  par un point.
+- Pas de point-virgule en fin de puce, ni de phrase unique découpée en
+  puces.
+- Une puce qui commence par un nom de fichier ou un terme de code (ex.
+  `SKILL.md`) garde ce terme tel quel, puis suit la même règle.
+
 ## Langue
 
 - Documentation, commentaires, messages de commit, issues et PR : **français**.
 - Classes CSS, variables CSS, noms de thèmes et de fichiers de code :
   **anglais**. Les noms de fichiers d'exemples peuvent rester en français
   (`prise-en-main.md`, `apercu.png`).
+- Seul l'avertissement en tête du README racine est en anglais, pour les
+  lecteurs non francophones : il signale que le reste du dépôt est en
+  français.
 
 ## Git et versions
 
@@ -143,5 +157,5 @@ et à intégrer à ce dépôt sous le nom `marp-geodata-paris`
 ## Contenu généré par IA
 
 Une grande partie du dépôt est produite avec l'assistance d'une IA.
-L'avertissement du README racine (« Contenu généré par IA ») doit être
-conservé.
+La section « Contenu généré par IA » du README racine doit être
+conservée.

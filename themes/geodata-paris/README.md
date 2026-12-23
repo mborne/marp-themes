@@ -64,9 +64,9 @@ Directives utiles : `<!-- _paginate: skip -->` (couverture, clôture),
 
 Classes de texte (HTML) :
 
-- communes à tous les thèmes : `.primary` (couleur principale), `.small`,
-  `.source` (mention de source en bas de diapo), `.figure` (chiffre clé) ;
-- propres à ce thème (couleurs d'accent de la charte) : `.blue`, `.purple`,
+- Communes à tous les thèmes : `.primary` (couleur principale), `.small`,
+  `.source` (mention de source en bas de diapo), `.figure` (chiffre clé).
+- Propres à ce thème (couleurs d'accent de la charte) : `.blue`, `.purple`,
   `.mauve`, `.orange`, `.magenta`, `.brick`, `.raspberry`, `.yellow`.
 
 `<mark>` surligne en jaune pâle (en jaune sur les aplats bleus).
