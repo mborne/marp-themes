@@ -11,7 +11,7 @@ Thèmes [Marp](https://marp.app/) (Markdown → HTML / PDF / PPTX).
 > - Aucun support ni suivi n'est garanti.
 > - Les classes, variables et noms de thèmes peuvent changer sans préavis
 >   tant que la version est en `0.x`.
-> - Les issues et PR externes sont lues, mais pas forcément traitées.
+> - Les issues et PR externes ne seront pas traitées.
 >
 > Ces thèmes sont des interprétations de chartes graphiques pour Marp : ils
 > ne constituent pas des outils officiels des organismes cités et ne
@@ -30,7 +30,7 @@ Thèmes [Marp](https://marp.app/) (Markdown → HTML / PDF / PPTX).
 > - No support or maintenance is guaranteed.
 > - Classes, variables and theme names may change without notice while the
 >   version is `0.x`.
-> - External issues and PRs are read, but not necessarily addressed.
+> - External issues and PRs will not be addressed.
 >
 > These themes are interpretations of visual identity guidelines for Marp:
 > they are not official tools of the organizations mentioned and do not
