@@ -160,5 +160,6 @@ correctement écrit, accents de couleur utilisés avec parcimonie.
 Le thème se modifie dans le dépôt marp-themes, pas dans un deck : source
 `themes/geodata-paris/geodata-paris.base.css`, socle commun
 `themes/_shared/layout.css`, puis `npm run build` (régénère
-`dist/geodata-paris.css`, à ne jamais éditer à la main). Les conventions sont
-décrites dans `AGENTS.md` à la racine du dépôt.
+`dist/geodata-paris.css`, à ne jamais éditer à la main). Le fonctionnement du
+dépôt est décrit dans `CODING.md` et les règles de contribution dans
+`AGENTS.md`, à la racine du dépôt.
